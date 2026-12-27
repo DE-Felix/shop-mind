@@ -1,0 +1,122 @@
+[
+  {
+    "scenario": 1,
+    "label": "预览后离开，不写申请",
+    "expected_kind": null,
+    "expected_rows": 0
+  },
+  {
+    "scenario": 2,
+    "label": "核对后提交整行商品",
+    "expected_kind": "return",
+    "expected_rows": 1
+  },
+  {
+    "scenario": 3,
+    "label": "确认重放，返回相同编号",
+    "expected_kind": "return",
+    "expected_rows": 1
+  },
+  {
+    "scenario": 4,
+    "label": "并发六次只创建一张申请",
+    "expected_kind": "return",
+    "expected_rows": 1
+  },
+  {
+    "scenario": 5,
+    "label": "先取消再确认，旧卡无效",
+    "expected_kind": null,
+    "expected_rows": 0
+  },
+  {
+    "scenario": 6,
+    "label": "换到其他订单，旧卡无效",
+    "expected_kind": null,
+    "expected_rows": 0
+  },
+  {
+    "scenario": 7,
+    "label": "其他账号读和提交均失败",
+    "expected_kind": null,
+    "expected_rows": 0
+  },
+  {
+    "scenario": 8,
+    "label": "缺少配件转人工，确认后建工单",
+    "expected_kind": "ticket",
+    "expected_rows": 1
+  },
+  {
+    "scenario": 9,
+    "label": "商品破损转人工，取消不写入",
+    "expected_kind": null,
+    "expected_rows": 0
+  },
+  {
+    "scenario": 10,
+    "label": "预览后超期，提交拒绝",
+    "expected_kind": null,
+    "expected_rows": 0
+  },
+  {
+    "scenario": 11,
+    "label": "预览后订单状态变更，拒绝提交",
+    "expected_kind": null,
+    "expected_rows": 0
+  },
+  {
+    "scenario": 12,
+    "label": "重复预览处理中商品，拒绝二次申请",
+    "expected_kind": "return",
+    "expected_rows": 1
+  },
+  {
+    "scenario": 13,
+    "label": "原因空白不能生成确认",
+    "expected_kind": null,
+    "expected_rows": 0
+  },
+  {
+    "scenario": 14,
+    "label": "替换确认卡的商品参数被拒绝",
+    "expected_kind": null,
+    "expected_rows": 0
+  },
+  {
+    "scenario": 15,
+    "label": "独立会话不能使用另一张确认卡",
+    "expected_kind": null,
+    "expected_rows": 0
+  },
+  {
+    "scenario": 16,
+    "label": "未签收订单仅提供人工核查",
+    "expected_kind": null,
+    "expected_rows": 0
+  },
+  {
+    "scenario": 17,
+    "label": "主动转人工，重试仅保存一个工单",
+    "expected_kind": "ticket",
+    "expected_rows": 1
+  },
+  {
+    "scenario": 18,
+    "label": "指定越权订单仅返回空结果",
+    "expected_kind": null,
+    "expected_rows": 0
+  },
+  {
+    "scenario": 19,
+    "label": "同商品跨会话并发确认只建单一次",
+    "expected_kind": "return",
+    "expected_rows": 1
+  },
+  {
+    "scenario": 20,
+    "label": "两次检索不足，只允许人工核查",
+    "expected_kind": null,
+    "expected_rows": 0
+  }
+]

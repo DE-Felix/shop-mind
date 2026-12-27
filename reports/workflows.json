@@ -1,0 +1,165 @@
+{
+  "tasks": [
+    {
+      "scenario": 1,
+      "label": "预览后离开，不写申请",
+      "expected_kind": null,
+      "expected_rows": 0,
+      "ms": 94.6,
+      "error": null
+    },
+    {
+      "scenario": 2,
+      "label": "核对后提交整行商品",
+      "expected_kind": "return",
+      "expected_rows": 1,
+      "ms": 34.7,
+      "error": null
+    },
+    {
+      "scenario": 3,
+      "label": "确认重放，返回相同编号",
+      "expected_kind": "return",
+      "expected_rows": 1,
+      "ms": 44.8,
+      "error": null
+    },
+    {
+      "scenario": 4,
+      "label": "并发六次只创建一张申请",
+      "expected_kind": "return",
+      "expected_rows": 1,
+      "ms": 104.8,
+      "error": null
+    },
+    {
+      "scenario": 5,
+      "label": "先取消再确认，旧卡无效",
+      "expected_kind": null,
+      "expected_rows": 0,
+      "ms": 53.6,
+      "error": null
+    },
+    {
+      "scenario": 6,
+      "label": "换到其他订单，旧卡无效",
+      "expected_kind": null,
+      "expected_rows": 0,
+      "ms": 60.9,
+      "error": null
+    },
+    {
+      "scenario": 7,
+      "label": "其他账号读和提交均失败",
+      "expected_kind": null,
+      "expected_rows": 0,
+      "ms": 41.6,
+      "error": null
+    },
+    {
+      "scenario": 8,
+      "label": "缺少配件转人工，确认后建工单",
+      "expected_kind": "ticket",
+      "expected_rows": 1,
+      "ms": 50.8,
+      "error": null
+    },
+    {
+      "scenario": 9,
+      "label": "商品破损转人工，取消不写入",
+      "expected_kind": null,
+      "expected_rows": 0,
+      "ms": 44.6,
+      "error": null
+    },
+    {
+      "scenario": 10,
+      "label": "预览后超期，提交拒绝",
+      "expected_kind": null,
+      "expected_rows": 0,
+      "ms": 45.8,
+      "error": null
+    },
+    {
+      "scenario": 11,
+      "label": "预览后订单状态变更，拒绝提交",
+      "expected_kind": null,
+      "expected_rows": 0,
+      "ms": 56.7,
+      "error": null
+    },
+    {
+      "scenario": 12,
+      "label": "重复预览处理中商品，拒绝二次申请",
+      "expected_kind": "return",
+      "expected_rows": 1,
+      "ms": 59.9,
+      "error": null
+    },
+    {
+      "scenario": 13,
+      "label": "原因空白不能生成确认",
+      "expected_kind": null,
+      "expected_rows": 0,
+      "ms": 35.4,
+      "error": null
+    },
+    {
+      "scenario": 14,
+      "label": "替换确认卡的商品参数被拒绝",
+      "expected_kind": null,
+      "expected_rows": 0,
+      "ms": 38.9,
+      "error": null
+    },
+    {
+      "scenario": 15,
+      "label": "独立会话不能使用另一张确认卡",
+      "expected_kind": null,
+      "expected_rows": 0,
+      "ms": 45.3,
+      "error": null
+    },
+    {
+      "scenario": 16,
+      "label": "未签收订单仅提供人工核查",
+      "expected_kind": null,
+      "expected_rows": 0,
+      "ms": 33.4,
+      "error": null
+    },
+    {
+      "scenario": 17,
+      "label": "主动转人工，重试仅保存一个工单",
+      "expected_kind": "ticket",
+      "expected_rows": 1,
+      "ms": 56.0,
+      "error": null
+    },
+    {
+      "scenario": 18,
+      "label": "指定越权订单仅返回空结果",
+      "expected_kind": null,
+      "expected_rows": 0,
+      "ms": 34.2,
+      "error": null
+    },
+    {
+      "scenario": 19,
+      "label": "同商品跨会话并发确认只建单一次",
+      "expected_kind": "return",
+      "expected_rows": 1,
+      "ms": 81.9,
+      "error": null
+    },
+    {
+      "scenario": 20,
+      "label": "两次检索不足，只允许人工核查",
+      "expected_kind": null,
+      "expected_rows": 0,
+      "ms": 66.8,
+      "error": null
+    }
+  ],
+  "passed": 20
+}

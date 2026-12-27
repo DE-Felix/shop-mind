@@ -1,0 +1,12 @@
+[
+  {"query":"Air S 打开降噪一次听多久？","product_id":"AIR-S","source":"products/air-s.md#续航与充电","expected":"6 小时"},
+  {"query":"Air Lite 加上充电盒能听多久？","product_id":"AIR-LITE","source":"products/air-lite.md#续航与充电","expected":"40 小时"},
+  {"query":"Air Lite 能在地铁上主动降噪吗？","product_id":"AIR-LITE","source":"products/air-lite.md#降噪模式","expected":"无主动降噪"},
+  {"query":"Air S 怎么切换通透模式？","product_id":"AIR-S","source":"products/air-s.md#降噪模式","expected":"长按左耳"},
+  {"query":"Air S 可以同时连手机和电脑吗？","product_id":"AIR-S","source":"products/air-s.md#蓝牙连接","expected":"两台设备"},
+  {"query":"签收后几天内可以无理由退货？","source":"policies/returns-v2.md#第一条 申请期限","expected":"第 7 天"},
+  {"query":"耳机退货缺少充电线怎么办？","source":"policies/returns-v2.md#第二条 商品状态","expected":"转人工"},
+  {"query":"包裹到哪里看？","source":"faq/help.json#怎么查看物流进度？","expected":"查看物流"},
+  {"query":"这款耳机续航多久？","clarify":"请确认是 Air S 还是 Air Lite，以及单次或含盒续航。"},
+  {"query":"我买的耳机今天还能退吗？","clarify":"请先确认订单、签收时间、商品状态和配件是否齐全。"}
+]

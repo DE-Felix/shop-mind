@@ -1,0 +1,14 @@
+pymilvus==3.0.7
+sentence-transformers==5.7.0
+transformers==4.57.6
+torch>=2.6,<3
+python-dotenv>=1,<2
+langchain-text-splitters==1.2.0
+langchain-core>=1.4,<2
+SQLAlchemy>=2.0,<2.1
+PyMySQL[rsa]>=1.1,<2
+langchain==1.7.1
+langchain-ollama==1.2.0
+fastapi==0.168.5
+uvicorn==0.58.0
+httpx==0.28.1

@@ -1,0 +1,282 @@
+[
+  {
+    "query": "商家审核前想撤回售后单从哪里操作",
+    "source": "policies/returns-v2.md#第三条 提交与撤销"
+  },
+  {
+    "query": "听澜 Air S 普通播放带盒总时长是多少",
+    "source": "products/air-s.md#续航与充电"
+  },
+  {
+    "query": "打开 ANC 后 Air S 连充电仓共可用几小时",
+    "source": "products/air-s.md#续航与充电"
+  },
+  {
+    "query": "Air S 官方测试续航采用多大音量",
+    "source": "products/air-s.md#续航与充电"
+  },
+  {
+    "query": "给 S 款耳机补电要用什么线",
+    "source": "products/air-s.md#续航与充电"
+  },
+  {
+    "query": "Air S 总共提供哪几种听音模式",
+    "source": "products/air-s.md#降噪模式"
+  },
+  {
+    "query": "我戴 Air S 坐车怕错过报站应该选哪个档",
+    "source": "products/air-s.md#降噪模式"
+  },
+  {
+    "query": "听澜 S 通勤隔绝噪声建议用哪档",
+    "source": "products/air-s.md#降噪模式"
+  },
+  {
+    "query": "S 款触控区要按几秒才会换模式",
+    "source": "products/air-s.md#降噪模式"
+  },
+  {
+    "query": "Air S 第一次配对要按哪个按钮",
+    "source": "products/air-s.md#蓝牙连接"
+  },
+  {
+    "query": "听澜 Air S 添加新设备之前需要做什么",
+    "source": "products/air-s.md#蓝牙连接"
+  },
+  {
+    "query": "初次连接 S 款时搜索哪个蓝牙名称",
+    "source": "products/air-s.md#蓝牙连接"
+  },
+  {
+    "query": "Air S 配对键应该持续按多长时间",
+    "source": "products/air-s.md#蓝牙连接"
+  },
+  {
+    "query": "Air S 出厂戴的是多大的耳塞",
+    "source": "products/air-s.md#随盒配件"
+  },
+  {
+    "query": "S 款包装里备了几种耳塞规格",
+    "source": "products/air-s.md#随盒配件"
+  },
+  {
+    "query": "买听澜 Air S 会附送充电线吗",
+    "source": "products/air-s.md#随盒配件"
+  },
+  {
+    "query": "Air S 到手开箱都有哪些东西",
+    "source": "products/air-s.md#随盒配件"
+  },
+  {
+    "query": "Air Lite 不带充电仓能连续听几个小时",
+    "source": "products/air-lite.md#续航与充电"
+  },
+  {
+    "query": "Lite 的充电盒是什么插口",
+    "source": "products/air-lite.md#续航与充电"
+  },
+  {
+    "query": "听澜 Lite 做电量测试时音量开到了多少",
+    "source": "products/air-lite.md#续航与充电"
+  },
+  {
+    "query": "Air Lite 通话降噪改善谁听到的声音",
+    "source": "products/air-lite.md#降噪模式"
+  },
+  {
+    "query": "Lite 有让外界声音传进来的模式吗",
+    "source": "products/air-lite.md#降噪模式"
+  },
+  {
+    "query": "听澜 Lite 在电话中能否削减背景噪音",
+    "source": "products/air-lite.md#降噪模式"
+  },
+  {
+    "query": "Lite 从手机换到电脑前需要做什么",
+    "source": "products/air-lite.md#蓝牙连接"
+  },
+  {
+    "query": "电脑版蓝牙搜索 Lite 时列表里的名字是什么",
+    "source": "products/air-lite.md#蓝牙连接"
+  },
+  {
+    "query": "Air Lite 一次允许几台设备在线",
+    "source": "products/air-lite.md#蓝牙连接"
+  },
+  {
+    "query": "Lite 耳塞可以拆下来换吗",
+    "source": "products/air-lite.md#随盒配件"
+  },
+  {
+    "query": "Air Lite 是半入耳还是全入耳",
+    "source": "products/air-lite.md#随盒配件"
+  },
+  {
+    "query": "听澜 Lite 包装里有充电盒和线吗",
+    "source": "products/air-lite.md#随盒配件"
+  },
+  {
+    "query": "签收当天算退货期第一天吗",
+    "source": "policies/returns-v2.md#第一条 申请期限"
+  },
+  {
+    "query": "申请截止按哪一个时区判断",
+    "source": "policies/returns-v2.md#第一条 申请期限"
+  },
+  {
+    "query": "无理由申请最后一天几点关门",
+    "source": "policies/returns-v2.md#第一条 申请期限"
+  },
+  {
+    "query": "店家以什么记录判定退货起始日",
+    "source": "policies/returns-v2.md#第一条 申请期限"
+  },
+  {
+    "query": "无理由寄回时对耳机外观有何要求",
+    "source": "policies/returns-v2.md#第二条 商品状态"
+  },
+  {
+    "query": "怀疑质量问题可以走自动退货吗",
+    "source": "policies/returns-v2.md#第二条 商品状态"
+  },
+  {
+    "query": "退回商品需要把哪些东西一起交回",
+    "source": "policies/returns-v2.md#第二条 商品状态"
+  },
+  {
+    "query": "退货单提交后什么时候还可以撤销",
+    "source": "policies/returns-v2.md#第三条 提交与撤销"
+  },
+  {
+    "query": "同一商品的售后正在处理中还要重新申请吗",
+    "source": "policies/returns-v2.md#第三条 提交与撤销"
+  },
+  {
+    "query": "申请退货在哪里选具体商品",
+    "source": "policies/returns-v2.md#第三条 提交与撤销"
+  },
+  {
+    "query": "退货原因填完后还需要执行哪一步",
+    "source": "policies/returns-v2.md#第三条 提交与撤销"
+  },
+  {
+    "query": "退货仓库验收后店铺什么时候发起退款",
+    "source": "policies/returns-v2.md#第四条 退款进度"
+  },
+  {
+    "query": "我退的钱会到哪个账户",
+    "source": "policies/returns-v2.md#第四条 退款进度"
+  },
+  {
+    "query": "最终退款到账时间受什么影响",
+    "source": "policies/returns-v2.md#第四条 退款进度"
+  },
+  {
+    "query": "同一订单分开寄的包裹要查几个运单",
+    "source": "faq/help.json#怎么查看物流进度？"
+  },
+  {
+    "query": "我的订单里点哪个入口能跟踪快递",
+    "source": "faq/help.json#怎么查看物流进度？"
+  },
+  {
+    "query": "订单列表一片空白时该检查哪些条件",
+    "source": "faq/help.json#为什么找不到订单？"
+  },
+  {
+    "query": "查不到之前买的东西需要核对哪个账号",
+    "source": "faq/help.json#为什么找不到订单？"
+  },
+  {
+    "query": "订单筛选条件没问题但仍没记录找谁帮忙",
+    "source": "faq/help.json#为什么找不到订单？"
+  },
+  {
+    "query": "蓝牙显示已连上却静音要先查哪个输出",
+    "source": "faq/help.json#耳机已连接但没有声音怎么办？"
+  },
+  {
+    "query": "耳机连好了没声音要调哪种音量",
+    "source": "faq/help.json#耳机已连接但没有声音怎么办？"
+  },
+  {
+    "query": "媒体音量正常耳机仍然无声还可以试什么",
+    "source": "faq/help.json#耳机已连接但没有声音怎么办？"
+  },
+  {
+    "query": "发货前想改收件地址在哪里操作",
+    "source": "faq/help.json#可以修改收货地址吗？"
+  },
+  {
+    "query": "快递已经发出后想拦截该联系谁",
+    "source": "faq/help.json#可以修改收货地址吗？"
+  },
+  {
+    "query": "待发货状态能看到改地址的入口吗",
+    "source": "faq/help.json#可以修改收货地址吗？"
+  },
+  {
+    "query": "订单处于什么状态才可以申请电子票据",
+    "source": "faq/help.json#怎样申请电子发票？"
+  },
+  {
+    "query": "开票前要核对哪两项信息",
+    "source": "faq/help.json#怎样申请电子发票？"
+  },
+  {
+    "query": "电子发票申请入口在什么位置",
+    "source": "faq/help.json#怎样申请电子发票？"
+  },
+  {
+    "query": "我想跟踪售后处理结果应该进入哪个菜单",
+    "source": "faq/help.json#如何查询售后申请？"
+  },
+  {
+    "query": "退款及售后里按什么查某一笔申请",
+    "source": "faq/help.json#如何查询售后申请？"
+  },
+  {
+    "query": "查看耳机退货处理进度要先打开哪一页",
+    "source": "faq/help.json#如何查询售后申请？"
+  },
+  {
+    "query": "Air S 防水等级是多少",
+    "action": "handoff"
+  },
+  {
+    "query": "Air Lite 支持无线充电吗",
+    "action": "handoff"
+  },
+  {
+    "query": "能定制刻字吗",
+    "action": "handoff"
+  },
+  {
+    "query": "Air S 的重量是多少克",
+    "action": "handoff"
+  },
+  {
+    "query": "右耳单独补购价格多少",
+    "action": "handoff"
+  },
+  {
+    "query": "耳机保修期多长",
+    "action": "handoff"
+  },
+  {
+    "query": "Lite 是哪种蓝牙芯片",
+    "action": "handoff"
+  },
+  {
+    "query": "可以寄往国外吗",
+    "action": "handoff"
+  },
+  {
+    "query": "S 的电池容量多少毫安",
+    "action": "handoff"
+  },
+  {
+    "query": "耳机是否支持 aptX",
+    "action": "handoff"
+  }
+]

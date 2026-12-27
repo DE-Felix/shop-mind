@@ -1,0 +1,510 @@
+{
+  "info": {
+    "server": "3.0.8",
+    "collection": "shop_catalog_m3_2a46ff720204b6505086c7a8",
+    "embedding": "D:\\shop-mind\\models\\bge-m3",
+    "reranker": "D:\\shop-mind\\models\\bge-reranker-v2-m3",
+    "warmup_ms": 89197.35
+  },
+  "summary": {
+    "questions": 8,
+    "top1": 8,
+    "top5": 8,
+    "clarify": 2,
+    "stale": 0,
+    "median_ms": 1218.28
+  },
+  "rows": [
+    {
+      "query": "Air S 打开降噪一次听多久？",
+      "product_id": "AIR-S",
+      "source": "products/air-s.md#续航与充电",
+      "expected": "6 小时",
+      "encode_ms": 122.4,
+      "hybrid_rrf_ms": 20.46,
+      "candidates": [
+        "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+        "product:air-s:v1:0135a483d8248d2cbcd5:0",
+        "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+        "product:air-s:v1:001d0fc8172a5534dc64:0"
+      ],
+      "rerank_ms": 1000.24,
+      "total_ms": 1143.15,
+      "results": [
+        {
+          "chunk_id": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "source": "products/air-s.md#续航与充电",
+          "score": 0.990743,
+          "content": "关闭主动降噪时，单次播放约 8 小时，搭配充电盒共约 32 小时。开启主动降噪时，单次约 6 小时，含充电盒共约 24 小时。数据来自 50% 音量的模拟测试。使用 USB-C 线充电。"
+        },
+        {
+          "chunk_id": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "source": "products/air-s.md#降噪模式",
+          "score": 0.56364,
+          "content": "支持主动降噪、通透和普通三种模式。长按左耳触控区两秒切换。地铁通勤建议开启主动降噪，听站台广播时切到通透模式。"
+        },
+        {
+          "chunk_id": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "source": "products/air-s.md#蓝牙连接",
+          "score": 0.086141,
+          "content": "支持同时连接两台设备。首次配对请打开盒盖，长按盒身按键三秒，在设备上选择“听澜 Air S”。连接第二台设备时重新进入配对模式。"
+        },
+        {
+          "chunk_id": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "source": "products/air-s.md#随盒配件",
+          "score": 0.000773,
+          "content": "含充电盒、USB-C 充电线和三种尺寸的耳塞。默认安装中号耳塞。"
+        }
+      ],
+      "stale": [],
+      "rank": 1
+    },
+    {
+      "query": "Air Lite 加上充电盒能听多久？",
+      "product_id": "AIR-LITE",
+      "source": "products/air-lite.md#续航与充电",
+      "expected": "40 小时",
+      "encode_ms": 84.66,
+      "hybrid_rrf_ms": 6.52,
+      "candidates": [
+        "product:air-lite:v1:001d0fc8172a5534dc64:0",
+        "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+        "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+        "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+      ],
+      "rerank_ms": 777.92,
+      "total_ms": 869.12,
+      "results": [
+        {
+          "chunk_id": "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+          "source": "products/air-lite.md#续航与充电",
+          "score": 0.998038,
+          "content": "在 50% 音量的模拟测试下，单次播放约 10 小时，搭配充电盒共约 40 小时。充电盒使用 USB-C 接口。"
+        },
+        {
+          "chunk_id": "product:air-lite:v1:001d0fc8172a5534dc64:0",
+          "source": "products/air-lite.md#随盒配件",
+          "score": 0.097455,
+          "content": "含充电盒和 USB-C 充电线。半入耳设计，无可拆卸硅胶耳塞。"
+        },
+        {
+          "chunk_id": "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+          "source": "products/air-lite.md#蓝牙连接",
+          "score": 0.037275,
+          "content": "一次只能连接一台设备。切换到电脑前，先断开手机上的蓝牙连接，再打开盒盖，在电脑端选择“听澜 Air Lite”。"
+        },
+        {
+          "chunk_id": "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+          "source": "products/air-lite.md#降噪模式",
+          "score": 0.002594,
+          "content": "仅支持麦克风通话降噪，用于降低对方听到的环境声。听音乐时无主动降噪功能，也没有通透模式。"
+        }
+      ],
+      "stale": [],
+      "rank": 1
+    },
+    {
+      "query": "Air Lite 能在地铁上主动降噪吗？",
+      "product_id": "AIR-LITE",
+      "source": "products/air-lite.md#降噪模式",
+      "expected": "无主动降噪",
+      "encode_ms": 76.94,
+      "hybrid_rrf_ms": 8.24,
+      "candidates": [
+        "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+        "product:air-lite:v1:001d0fc8172a5534dc64:0",
+        "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+        "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+      ],
+      "rerank_ms": 778.8,
+      "total_ms": 864.0,
+      "results": [
+        {
+          "chunk_id": "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+          "source": "products/air-lite.md#降噪模式",
+          "score": 0.937878,
+          "content": "仅支持麦克风通话降噪，用于降低对方听到的环境声。听音乐时无主动降噪功能，也没有通透模式。"
+        },
+        {
+          "chunk_id": "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+          "source": "products/air-lite.md#蓝牙连接",
+          "score": 0.003055,
+          "content": "一次只能连接一台设备。切换到电脑前，先断开手机上的蓝牙连接，再打开盒盖，在电脑端选择“听澜 Air Lite”。"
+        },
+        {
+          "chunk_id": "product:air-lite:v1:001d0fc8172a5534dc64:0",
+          "source": "products/air-lite.md#随盒配件",
+          "score": 0.002507,
+          "content": "含充电盒和 USB-C 充电线。半入耳设计，无可拆卸硅胶耳塞。"
+        },
+        {
+          "chunk_id": "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+          "source": "products/air-lite.md#续航与充电",
+          "score": 0.001026,
+          "content": "在 50% 音量的模拟测试下，单次播放约 10 小时，搭配充电盒共约 40 小时。充电盒使用 USB-C 接口。"
+        }
+      ],
+      "stale": [],
+      "rank": 1
+    },
+    {
+      "query": "Air S 怎么切换通透模式？",
+      "product_id": "AIR-S",
+      "source": "products/air-s.md#降噪模式",
+      "expected": "长按左耳",
+      "encode_ms": 81.94,
+      "hybrid_rrf_ms": 7.02,
+      "candidates": [
+        "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+        "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+        "product:air-s:v1:001d0fc8172a5534dc64:0",
+        "product:air-s:v1:0135a483d8248d2cbcd5:0"
+      ],
+      "rerank_ms": 1105.43,
+      "total_ms": 1194.41,
+      "results": [
+        {
+          "chunk_id": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "source": "products/air-s.md#降噪模式",
+          "score": 0.988352,
+          "content": "支持主动降噪、通透和普通三种模式。长按左耳触控区两秒切换。地铁通勤建议开启主动降噪，听站台广播时切到通透模式。"
+        },
+        {
+          "chunk_id": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "source": "products/air-s.md#蓝牙连接",
+          "score": 0.051977,
+          "content": "支持同时连接两台设备。首次配对请打开盒盖，长按盒身按键三秒，在设备上选择“听澜 Air S”。连接第二台设备时重新进入配对模式。"
+        },
+        {
+          "chunk_id": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "source": "products/air-s.md#随盒配件",
+          "score": 0.001296,
+          "content": "含充电盒、USB-C 充电线和三种尺寸的耳塞。默认安装中号耳塞。"
+        },
+        {
+          "chunk_id": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "source": "products/air-s.md#续航与充电",
+          "score": 0.00115,
+          "content": "关闭主动降噪时，单次播放约 8 小时，搭配充电盒共约 32 小时。开启主动降噪时，单次约 6 小时，含充电盒共约 24 小时。数据来自 50% 音量的模拟测试。使用 USB-C 线充电。"
+        }
+      ],
+      "stale": [],
+      "rank": 1
+    },
+    {
+      "query": "Air S 可以同时连手机和电脑吗？",
+      "product_id": "AIR-S",
+      "source": "products/air-s.md#蓝牙连接",
+      "expected": "两台设备",
+      "encode_ms": 86.55,
+      "hybrid_rrf_ms": 7.43,
+      "candidates": [
+        "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+        "product:air-s:v1:001d0fc8172a5534dc64:0",
+        "product:air-s:v1:0135a483d8248d2cbcd5:0",
+        "product:air-s:v1:49d4725c9eba6df2bfbb:0"
+      ],
+      "rerank_ms": 1148.13,
+      "total_ms": 1242.14,
+      "results": [
+        {
+          "chunk_id": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "source": "products/air-s.md#蓝牙连接",
+          "score": 0.939446,
+          "content": "支持同时连接两台设备。首次配对请打开盒盖，长按盒身按键三秒，在设备上选择“听澜 Air S”。连接第二台设备时重新进入配对模式。"
+        },
+        {
+          "chunk_id": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "source": "products/air-s.md#随盒配件",
+          "score": 0.025904,
+          "content": "含充电盒、USB-C 充电线和三种尺寸的耳塞。默认安装中号耳塞。"
+        },
+        {
+          "chunk_id": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "source": "products/air-s.md#续航与充电",
+          "score": 0.009376,
+          "content": "关闭主动降噪时，单次播放约 8 小时，搭配充电盒共约 32 小时。开启主动降噪时，单次约 6 小时，含充电盒共约 24 小时。数据来自 50% 音量的模拟测试。使用 USB-C 线充电。"
+        },
+        {
+          "chunk_id": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "source": "products/air-s.md#降噪模式",
+          "score": 0.009202,
+          "content": "支持主动降噪、通透和普通三种模式。长按左耳触控区两秒切换。地铁通勤建议开启主动降噪，听站台广播时切到通透模式。"
+        }
+      ],
+      "stale": [],
+      "rank": 1
+    },
+    {
+      "query": "签收后几天内可以无理由退货？",
+      "source": "policies/returns-v2.md#第一条 申请期限",
+      "expected": "第 7 天",
+      "encode_ms": 96.17,
+      "hybrid_rrf_ms": 7.01,
+      "candidates": [
+        "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+        "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+        "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+        "policy:returns:v2:cc1326b8da40169439d1:0",
+        "faq:help:v1:ccabd747343fc4b174c8:0",
+        "faq:help:v1:43c074d61fa6099b2eaa:0",
+        "product:air-lite:v1:001d0fc8172a5534dc64:0",
+        "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+        "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+        "faq:help:v1:8c1d7913c005493ca764:0"
+      ],
+      "rerank_ms": 2123.53,
+      "total_ms": 2226.73,
+      "results": [
+        {
+          "chunk_id": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "source": "policies/returns-v2.md#第一条 申请期限",
+          "score": 0.858483,
+          "content": "听澜 Air S 和 Air Lite 的无理由退货申请从签收次日零时起算，至第 7 天 23:59:59 截止，按北京时间计算。以订单记录中的签收时间为准。"
+        },
+        {
+          "chunk_id": "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+          "source": "policies/returns-v2.md#第四条 退款进度",
+          "score": 0.065076,
+          "content": "仓库验收通过后，店铺在 2 个工作日内发起原路退款。实际到账时间取决于支付渠道。可在售后详情查询退款进度。"
+        },
+        {
+          "chunk_id": "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+          "source": "policies/returns-v2.md#第二条 商品状态",
+          "score": 0.023264,
+          "content": "申请无理由退货时请确认商品无损坏，耳机、充电盒及该型号随盒附送的配件齐全。缺件或疑似质量问题请转人工核查。"
+        },
+        {
+          "chunk_id": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "source": "policies/returns-v2.md#第三条 提交与撤销",
+          "score": 0.009405,
+          "content": "在订单详情中选择商品和退货原因，核对退货摘要后确认提交。商家审核前可以在售后详情撤销，同一订单商品已有处理中申请时请查看原申请。"
+        },
+        {
+          "chunk_id": "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+          "source": "faq/help.json#如何查询售后申请？",
+          "score": 0.000568,
+          "content": "打开我的订单，进入退款及售后，按商品名称选择对应申请查看处理进度。"
+        }
+      ],
+      "stale": [],
+      "rank": 1
+    },
+    {
+      "query": "耳机退货缺少充电线怎么办？",
+      "source": "policies/returns-v2.md#第二条 商品状态",
+      "expected": "转人工",
+      "encode_ms": 81.01,
+      "hybrid_rrf_ms": 8.53,
+      "candidates": [
+        "faq:help:v1:75100af844e086a75f7c:0",
+        "product:air-lite:v1:001d0fc8172a5534dc64:0",
+        "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+        "product:air-s:v1:001d0fc8172a5534dc64:0",
+        "policy:returns:v2:cc1326b8da40169439d1:0",
+        "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+        "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+        "product:air-s:v1:0135a483d8248d2cbcd5:0",
+        "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+        "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+      ],
+      "rerank_ms": 1435.38,
+      "total_ms": 1524.93,
+      "results": [
+        {
+          "chunk_id": "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+          "source": "policies/returns-v2.md#第二条 商品状态",
+          "score": 0.368271,
+          "content": "申请无理由退货时请确认商品无损坏，耳机、充电盒及该型号随盒附送的配件齐全。缺件或疑似质量问题请转人工核查。"
+        },
+        {
+          "chunk_id": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "source": "policies/returns-v2.md#第三条 提交与撤销",
+          "score": 0.067919,
+          "content": "在订单详情中选择商品和退货原因，核对退货摘要后确认提交。商家审核前可以在售后详情撤销，同一订单商品已有处理中申请时请查看原申请。"
+        },
+        {
+          "chunk_id": "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+          "source": "policies/returns-v2.md#第四条 退款进度",
+          "score": 0.032604,
+          "content": "仓库验收通过后，店铺在 2 个工作日内发起原路退款。实际到账时间取决于支付渠道。可在售后详情查询退款进度。"
+        },
+        {
+          "chunk_id": "product:air-lite:v1:001d0fc8172a5534dc64:0",
+          "source": "products/air-lite.md#随盒配件",
+          "score": 0.007078,
+          "content": "含充电盒和 USB-C 充电线。半入耳设计，无可拆卸硅胶耳塞。"
+        },
+        {
+          "chunk_id": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "source": "policies/returns-v2.md#第一条 申请期限",
+          "score": 0.004774,
+          "content": "听澜 Air S 和 Air Lite 的无理由退货申请从签收次日零时起算，至第 7 天 23:59:59 截止，按北京时间计算。以订单记录中的签收时间为准。"
+        }
+      ],
+      "stale": [],
+      "rank": 1
+    },
+    {
+      "query": "包裹到哪里看？",
+      "source": "faq/help.json#怎么查看物流进度？",
+      "expected": "查看物流",
+      "encode_ms": 58.6,
+      "hybrid_rrf_ms": 7.92,
+      "candidates": [
+        "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+        "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+        "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+        "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+        "faq:help:v1:ccabd747343fc4b174c8:0",
+        "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+        "faq:help:v1:8c1d7913c005493ca764:0",
+        "faq:help:v1:43c074d61fa6099b2eaa:0",
+        "policy:returns:v2:cc1326b8da40169439d1:0",
+        "policy:returns:v2:cdb69f2c5e8abd729c27:0"
+      ],
+      "rerank_ms": 1082.71,
+      "total_ms": 1149.26,
+      "results": [
+        {
+          "chunk_id": "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+          "source": "faq/help.json#怎么查看物流进度？",
+          "score": 0.653563,
+          "content": "打开我的订单，选择对应订单，进入查看物流。分包发货时请分别查看各包裹的运单。"
+        },
+        {
+          "chunk_id": "faq:help:v1:ccabd747343fc4b174c8:0",
+          "source": "faq/help.json#可以修改收货地址吗？",
+          "score": 0.011677,
+          "content": "待发货订单可在订单详情查看修改地址入口。已发货订单请联系人工客服核实能否拦截。"
+        },
+        {
+          "chunk_id": "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+          "source": "faq/help.json#如何查询售后申请？",
+          "score": 0.010259,
+          "content": "打开我的订单，进入退款及售后，按商品名称选择对应申请查看处理进度。"
+        },
+        {
+          "chunk_id": "faq:help:v1:8c1d7913c005493ca764:0",
+          "source": "faq/help.json#为什么找不到订单？",
+          "score": 0.001186,
+          "content": "先核对当前登录账号和下单日期，再检查订单列表的状态筛选。仍找不到时可转人工核查。"
+        },
+        {
+          "chunk_id": "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+          "source": "policies/returns-v2.md#第四条 退款进度",
+          "score": 0.00044,
+          "content": "仓库验收通过后，店铺在 2 个工作日内发起原路退款。实际到账时间取决于支付渠道。可在售后详情查询退款进度。"
+        }
+      ],
+      "stale": [],
+      "rank": 1
+    },
+    {
+      "query": "这款耳机续航多久？",
+      "clarify": "请确认是 Air S 还是 Air Lite，以及单次或含盒续航。",
+      "encode_ms": 52.73,
+      "hybrid_rrf_ms": 6.35,
+      "candidates": [
+        "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+        "product:air-s:v1:0135a483d8248d2cbcd5:0",
+        "product:air-lite:v1:001d0fc8172a5534dc64:0",
+        "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+        "product:air-s:v1:001d0fc8172a5534dc64:0",
+        "faq:help:v1:75100af844e086a75f7c:0",
+        "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+        "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+        "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+        "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+      ],
+      "rerank_ms": 1213.99,
+      "total_ms": 1273.08,
+      "results": [
+        {
+          "chunk_id": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "source": "products/air-s.md#续航与充电",
+          "score": 0.902736,
+          "content": "关闭主动降噪时，单次播放约 8 小时，搭配充电盒共约 32 小时。开启主动降噪时，单次约 6 小时，含充电盒共约 24 小时。数据来自 50% 音量的模拟测试。使用 USB-C 线充电。"
+        },
+        {
+          "chunk_id": "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+          "source": "products/air-lite.md#续航与充电",
+          "score": 0.873646,
+          "content": "在 50% 音量的模拟测试下，单次播放约 10 小时，搭配充电盒共约 40 小时。充电盒使用 USB-C 接口。"
+        },
+        {
+          "chunk_id": "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+          "source": "products/air-lite.md#蓝牙连接",
+          "score": 0.001385,
+          "content": "一次只能连接一台设备。切换到电脑前，先断开手机上的蓝牙连接，再打开盒盖，在电脑端选择“听澜 Air Lite”。"
+        },
+        {
+          "chunk_id": "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+          "source": "policies/returns-v2.md#第二条 商品状态",
+          "score": 0.001242,
+          "content": "申请无理由退货时请确认商品无损坏，耳机、充电盒及该型号随盒附送的配件齐全。缺件或疑似质量问题请转人工核查。"
+        },
+        {
+          "chunk_id": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "source": "products/air-s.md#降噪模式",
+          "score": 0.000998,
+          "content": "支持主动降噪、通透和普通三种模式。长按左耳触控区两秒切换。地铁通勤建议开启主动降噪，听站台广播时切到通透模式。"
+        }
+      ],
+      "stale": []
+    },
+    {
+      "query": "我买的耳机今天还能退吗？",
+      "clarify": "请先确认订单、签收时间、商品状态和配件是否齐全。",
+      "encode_ms": 48.15,
+      "hybrid_rrf_ms": 6.41,
+      "candidates": [
+        "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+        "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+        "faq:help:v1:ccabd747343fc4b174c8:0",
+        "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+        "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+        "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+        "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+        "product:air-s:v1:001d0fc8172a5534dc64:0",
+        "policy:returns:v2:cc1326b8da40169439d1:0",
+        "policy:returns:v2:644b1e5eb03f99eb6f7a:0"
+      ],
+      "rerank_ms": 1218.08,
+      "total_ms": 1272.66,
+      "results": [
+        {
+          "chunk_id": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "source": "policies/returns-v2.md#第一条 申请期限",
+          "score": 0.697965,
+          "content": "听澜 Air S 和 Air Lite 的无理由退货申请从签收次日零时起算，至第 7 天 23:59:59 截止，按北京时间计算。以订单记录中的签收时间为准。"
+        },
+        {
+          "chunk_id": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "source": "policies/returns-v2.md#第三条 提交与撤销",
+          "score": 0.518604,
+          "content": "在订单详情中选择商品和退货原因，核对退货摘要后确认提交。商家审核前可以在售后详情撤销，同一订单商品已有处理中申请时请查看原申请。"
+        },
+        {
+          "chunk_id": "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+          "source": "policies/returns-v2.md#第四条 退款进度",
+          "score": 0.516261,
+          "content": "仓库验收通过后，店铺在 2 个工作日内发起原路退款。实际到账时间取决于支付渠道。可在售后详情查询退款进度。"
+        },
+        {
+          "chunk_id": "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+          "source": "policies/returns-v2.md#第二条 商品状态",
+          "score": 0.481647,
+          "content": "申请无理由退货时请确认商品无损坏，耳机、充电盒及该型号随盒附送的配件齐全。缺件或疑似质量问题请转人工核查。"
+        },
+        {
+          "chunk_id": "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+          "source": "faq/help.json#如何查询售后申请？",
+          "score": 0.014904,
+          "content": "打开我的订单，进入退款及售后，按商品名称选择对应申请查看处理进度。"
+        }
+      ],
+      "stale": []
+    }
+  ]
+}

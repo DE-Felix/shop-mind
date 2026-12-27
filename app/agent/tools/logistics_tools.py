@@ -1,0 +1,14 @@
+from langchain_core.tools import tool
+
+from app.services.logistics_service import shipment_rows
+
+
+def logistics_tool(engine, user_id):
+    @tool
+    def get_logistics(order_id: str) -> dict:
+        """查询本人订单状态及全部包裹。packages 为空代表暂时没有物流记录。"""
+        with engine.connect() as conn:
+            result = shipment_rows(conn, user_id, order_id)
+            return result or {"error": "未找到该订单"}
+
+    return get_logistics

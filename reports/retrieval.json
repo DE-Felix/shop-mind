@@ -1,0 +1,4294 @@
+{
+  "collection": "shop_catalog_m3_2a46ff720204b6505086c7a8",
+  "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "cold_ms": 12450.8,
+  "groups": {
+    "bm25": {
+      "summary": {
+        "n": 60,
+        "short": 26,
+        "hits": 58,
+        "mrr10": 0.8832,
+        "p95_ms": 7.2,
+        "median_ms": 4.75
+      },
+      "rows": [
+        {
+          "query": "商家审核前想撤回售后单从哪里操作",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0"
+          ],
+          "ms": 5.7,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Air S 普通播放带盒总时长是多少",
+          "target": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0"
+          ],
+          "ms": 7.3,
+          "rank": 2
+        },
+        {
+          "query": "打开 ANC 后 Air S 连充电仓共可用几小时",
+          "target": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0"
+          ],
+          "ms": 5.3,
+          "rank": 1
+        },
+        {
+          "query": "Air S 官方测试续航采用多大音量",
+          "target": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 6.3,
+          "rank": 2
+        },
+        {
+          "query": "给 S 款耳机补电要用什么线",
+          "target": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 4.7,
+          "rank": 2
+        },
+        {
+          "query": "Air S 总共提供哪几种听音模式",
+          "target": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 4.5,
+          "rank": 1
+        },
+        {
+          "query": "我戴 Air S 坐车怕错过报站应该选哪个档",
+          "target": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 4.8,
+          "rank": 6
+        },
+        {
+          "query": "听澜 S 通勤隔绝噪声建议用哪档",
+          "target": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0"
+          ],
+          "ms": 4.8,
+          "rank": 1
+        },
+        {
+          "query": "S 款触控区要按几秒才会换模式",
+          "target": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 5.2,
+          "rank": 1
+        },
+        {
+          "query": "Air S 第一次配对要按哪个按钮",
+          "target": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 4.6,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Air S 添加新设备之前需要做什么",
+          "target": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 4.2,
+          "rank": 1
+        },
+        {
+          "query": "初次连接 S 款时搜索哪个蓝牙名称",
+          "target": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 4.7,
+          "rank": 1
+        },
+        {
+          "query": "Air S 配对键应该持续按多长时间",
+          "target": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 3.6,
+          "rank": 1
+        },
+        {
+          "query": "Air S 出厂戴的是多大的耳塞",
+          "target": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0"
+          ],
+          "ms": 4.5,
+          "rank": 1
+        },
+        {
+          "query": "S 款包装里备了几种耳塞规格",
+          "target": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 4.6,
+          "rank": 1
+        },
+        {
+          "query": "买听澜 Air S 会附送充电线吗",
+          "target": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0"
+          ],
+          "ms": 4.3,
+          "rank": 1
+        },
+        {
+          "query": "Air S 到手开箱都有哪些东西",
+          "target": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 4.3,
+          "rank": 2
+        },
+        {
+          "query": "Air Lite 不带充电仓能连续听几个小时",
+          "target": "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 4.4,
+          "rank": 1
+        },
+        {
+          "query": "Lite 的充电盒是什么插口",
+          "target": "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0"
+          ],
+          "ms": 4.3,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Lite 做电量测试时音量开到了多少",
+          "target": "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0"
+          ],
+          "ms": 4.6,
+          "rank": 2
+        },
+        {
+          "query": "Air Lite 通话降噪改善谁听到的声音",
+          "target": "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 5.7,
+          "rank": 1
+        },
+        {
+          "query": "Lite 有让外界声音传进来的模式吗",
+          "target": "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0"
+          ],
+          "ms": 4.3,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Lite 在电话中能否削减背景噪音",
+          "target": "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0"
+          ],
+          "ms": 5.0,
+          "rank": 8
+        },
+        {
+          "query": "Lite 从手机换到电脑前需要做什么",
+          "target": "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 4.0,
+          "rank": 1
+        },
+        {
+          "query": "电脑版蓝牙搜索 Lite 时列表里的名字是什么",
+          "target": "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0"
+          ],
+          "ms": 4.4,
+          "rank": 1
+        },
+        {
+          "query": "Air Lite 一次允许几台设备在线",
+          "target": "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 4.3,
+          "rank": 1
+        },
+        {
+          "query": "Lite 耳塞可以拆下来换吗",
+          "target": "product:air-lite:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0"
+          ],
+          "ms": 4.4,
+          "rank": 2
+        },
+        {
+          "query": "Air Lite 是半入耳还是全入耳",
+          "target": "product:air-lite:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 4.2,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Lite 包装里有充电盒和线吗",
+          "target": "product:air-lite:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 4.5,
+          "rank": 1
+        },
+        {
+          "query": "签收当天算退货期第一天吗",
+          "target": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "top10": [
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0"
+          ],
+          "ms": 4.4,
+          "rank": 1
+        },
+        {
+          "query": "申请截止按哪一个时区判断",
+          "target": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "top10": [
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0"
+          ],
+          "ms": 4.4,
+          "rank": 1
+        },
+        {
+          "query": "无理由申请最后一天几点关门",
+          "target": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "top10": [
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 4.1,
+          "rank": 2
+        },
+        {
+          "query": "店家以什么记录判定退货起始日",
+          "target": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "top10": [
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0"
+          ],
+          "ms": 5.5,
+          "rank": 1
+        },
+        {
+          "query": "无理由寄回时对耳机外观有何要求",
+          "target": "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+          "top10": [
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 4.2,
+          "rank": 1
+        },
+        {
+          "query": "怀疑质量问题可以走自动退货吗",
+          "target": "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+          "top10": [
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "faq:help:v1:8c1d7913c005493ca764:0"
+          ],
+          "ms": 4.5,
+          "rank": 2
+        },
+        {
+          "query": "退回商品需要把哪些东西一起交回",
+          "target": "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+          "top10": [
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0"
+          ],
+          "ms": 3.5,
+          "rank": 1
+        },
+        {
+          "query": "退货单提交后什么时候还可以撤销",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0"
+          ],
+          "ms": 4.4,
+          "rank": 1
+        },
+        {
+          "query": "同一商品的售后正在处理中还要重新申请吗",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0"
+          ],
+          "ms": 4.4,
+          "rank": 1
+        },
+        {
+          "query": "申请退货在哪里选具体商品",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 4.6,
+          "rank": 1
+        },
+        {
+          "query": "退货原因填完后还需要执行哪一步",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0"
+          ],
+          "ms": 4.8,
+          "rank": 1
+        },
+        {
+          "query": "退货仓库验收后店铺什么时候发起退款",
+          "target": "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+          "top10": [
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0"
+          ],
+          "ms": 5.4,
+          "rank": 1
+        },
+        {
+          "query": "我退的钱会到哪个账户",
+          "target": "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+          "top10": [
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 5.1,
+          "rank": 5
+        },
+        {
+          "query": "最终退款到账时间受什么影响",
+          "target": "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+          "top10": [
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 5.2,
+          "rank": 1
+        },
+        {
+          "query": "同一订单分开寄的包裹要查几个运单",
+          "target": "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+          "top10": [
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 5.5,
+          "rank": 1
+        },
+        {
+          "query": "我的订单里点哪个入口能跟踪快递",
+          "target": "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+          "top10": [
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 5.5,
+          "rank": 1
+        },
+        {
+          "query": "订单列表一片空白时该检查哪些条件",
+          "target": "faq:help:v1:8c1d7913c005493ca764:0",
+          "top10": [
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0"
+          ],
+          "ms": 5.7,
+          "rank": 1
+        },
+        {
+          "query": "查不到之前买的东西需要核对哪个账号",
+          "target": "faq:help:v1:8c1d7913c005493ca764:0",
+          "top10": [
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 4.7,
+          "rank": 1
+        },
+        {
+          "query": "订单筛选条件没问题但仍没记录找谁帮忙",
+          "target": "faq:help:v1:8c1d7913c005493ca764:0",
+          "top10": [
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0"
+          ],
+          "ms": 5.2,
+          "rank": 1
+        },
+        {
+          "query": "蓝牙显示已连上却静音要先查哪个输出",
+          "target": "faq:help:v1:75100af844e086a75f7c:0",
+          "top10": [
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 6.6,
+          "rank": 1
+        },
+        {
+          "query": "耳机连好了没声音要调哪种音量",
+          "target": "faq:help:v1:75100af844e086a75f7c:0",
+          "top10": [
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 6.9,
+          "rank": 1
+        },
+        {
+          "query": "媒体音量正常耳机仍然无声还可以试什么",
+          "target": "faq:help:v1:75100af844e086a75f7c:0",
+          "top10": [
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 6.0,
+          "rank": 1
+        },
+        {
+          "query": "发货前想改收件地址在哪里操作",
+          "target": "faq:help:v1:ccabd747343fc4b174c8:0",
+          "top10": [
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 6.8,
+          "rank": 1
+        },
+        {
+          "query": "快递已经发出后想拦截该联系谁",
+          "target": "faq:help:v1:ccabd747343fc4b174c8:0",
+          "top10": [
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0"
+          ],
+          "ms": 6.9,
+          "rank": 1
+        },
+        {
+          "query": "待发货状态能看到改地址的入口吗",
+          "target": "faq:help:v1:ccabd747343fc4b174c8:0",
+          "top10": [
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 7.2,
+          "rank": 1
+        },
+        {
+          "query": "订单处于什么状态才可以申请电子票据",
+          "target": "faq:help:v1:43c074d61fa6099b2eaa:0",
+          "top10": [
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0"
+          ],
+          "ms": 6.3,
+          "rank": 2
+        },
+        {
+          "query": "开票前要核对哪两项信息",
+          "target": "faq:help:v1:43c074d61fa6099b2eaa:0",
+          "top10": [
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0"
+          ],
+          "ms": 24.6,
+          "rank": 1
+        },
+        {
+          "query": "电子发票申请入口在什么位置",
+          "target": "faq:help:v1:43c074d61fa6099b2eaa:0",
+          "top10": [
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 7.0,
+          "rank": 1
+        },
+        {
+          "query": "我想跟踪售后处理结果应该进入哪个菜单",
+          "target": "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+          "top10": [
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0"
+          ],
+          "ms": 5.9,
+          "rank": 1
+        },
+        {
+          "query": "退款及售后里按什么查某一笔申请",
+          "target": "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+          "top10": [
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0"
+          ],
+          "ms": 20.0,
+          "rank": 1
+        },
+        {
+          "query": "查看耳机退货处理进度要先打开哪一页",
+          "target": "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+          "top10": [
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0"
+          ],
+          "ms": 7.1,
+          "rank": 1
+        }
+      ]
+    },
+    "dense": {
+      "summary": {
+        "n": 60,
+        "short": 0,
+        "hits": 60,
+        "mrr10": 0.9417,
+        "p95_ms": 63.2,
+        "median_ms": 56.150000000000006
+      },
+      "rows": [
+        {
+          "query": "商家审核前想撤回售后单从哪里操作",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 60.3,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Air S 普通播放带盒总时长是多少",
+          "target": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 63.1,
+          "rank": 1
+        },
+        {
+          "query": "打开 ANC 后 Air S 连充电仓共可用几小时",
+          "target": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 71.1,
+          "rank": 1
+        },
+        {
+          "query": "Air S 官方测试续航采用多大音量",
+          "target": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 62.2,
+          "rank": 1
+        },
+        {
+          "query": "给 S 款耳机补电要用什么线",
+          "target": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 59.3,
+          "rank": 2
+        },
+        {
+          "query": "Air S 总共提供哪几种听音模式",
+          "target": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 54.4,
+          "rank": 1
+        },
+        {
+          "query": "我戴 Air S 坐车怕错过报站应该选哪个档",
+          "target": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0"
+          ],
+          "ms": 56.5,
+          "rank": 1
+        },
+        {
+          "query": "听澜 S 通勤隔绝噪声建议用哪档",
+          "target": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 57.5,
+          "rank": 1
+        },
+        {
+          "query": "S 款触控区要按几秒才会换模式",
+          "target": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "faq:help:v1:8c1d7913c005493ca764:0"
+          ],
+          "ms": 60.4,
+          "rank": 1
+        },
+        {
+          "query": "Air S 第一次配对要按哪个按钮",
+          "target": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 56.1,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Air S 添加新设备之前需要做什么",
+          "target": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 57.8,
+          "rank": 1
+        },
+        {
+          "query": "初次连接 S 款时搜索哪个蓝牙名称",
+          "target": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0"
+          ],
+          "ms": 56.7,
+          "rank": 1
+        },
+        {
+          "query": "Air S 配对键应该持续按多长时间",
+          "target": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 61.8,
+          "rank": 2
+        },
+        {
+          "query": "Air S 出厂戴的是多大的耳塞",
+          "target": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 53.3,
+          "rank": 1
+        },
+        {
+          "query": "S 款包装里备了几种耳塞规格",
+          "target": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0"
+          ],
+          "ms": 64.3,
+          "rank": 1
+        },
+        {
+          "query": "买听澜 Air S 会附送充电线吗",
+          "target": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0"
+          ],
+          "ms": 63.2,
+          "rank": 1
+        },
+        {
+          "query": "Air S 到手开箱都有哪些东西",
+          "target": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0"
+          ],
+          "ms": 50.1,
+          "rank": 1
+        },
+        {
+          "query": "Air Lite 不带充电仓能连续听几个小时",
+          "target": "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 58.2,
+          "rank": 1
+        },
+        {
+          "query": "Lite 的充电盒是什么插口",
+          "target": "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0"
+          ],
+          "ms": 56.2,
+          "rank": 2
+        },
+        {
+          "query": "听澜 Lite 做电量测试时音量开到了多少",
+          "target": "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 53.2,
+          "rank": 1
+        },
+        {
+          "query": "Air Lite 通话降噪改善谁听到的声音",
+          "target": "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0"
+          ],
+          "ms": 57.8,
+          "rank": 1
+        },
+        {
+          "query": "Lite 有让外界声音传进来的模式吗",
+          "target": "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 55.9,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Lite 在电话中能否削减背景噪音",
+          "target": "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 53.9,
+          "rank": 1
+        },
+        {
+          "query": "Lite 从手机换到电脑前需要做什么",
+          "target": "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 53.2,
+          "rank": 1
+        },
+        {
+          "query": "电脑版蓝牙搜索 Lite 时列表里的名字是什么",
+          "target": "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0"
+          ],
+          "ms": 62.0,
+          "rank": 1
+        },
+        {
+          "query": "Air Lite 一次允许几台设备在线",
+          "target": "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 52.8,
+          "rank": 1
+        },
+        {
+          "query": "Lite 耳塞可以拆下来换吗",
+          "target": "product:air-lite:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 52.9,
+          "rank": 1
+        },
+        {
+          "query": "Air Lite 是半入耳还是全入耳",
+          "target": "product:air-lite:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 55.8,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Lite 包装里有充电盒和线吗",
+          "target": "product:air-lite:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 55.0,
+          "rank": 1
+        },
+        {
+          "query": "签收当天算退货期第一天吗",
+          "target": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "top10": [
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 52.6,
+          "rank": 2
+        },
+        {
+          "query": "申请截止按哪一个时区判断",
+          "target": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "top10": [
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:8c1d7913c005493ca764:0"
+          ],
+          "ms": 50.3,
+          "rank": 1
+        },
+        {
+          "query": "无理由申请最后一天几点关门",
+          "target": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "top10": [
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0"
+          ],
+          "ms": 57.6,
+          "rank": 1
+        },
+        {
+          "query": "店家以什么记录判定退货起始日",
+          "target": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "top10": [
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 63.6,
+          "rank": 2
+        },
+        {
+          "query": "无理由寄回时对耳机外观有何要求",
+          "target": "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+          "top10": [
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 61.5,
+          "rank": 1
+        },
+        {
+          "query": "怀疑质量问题可以走自动退货吗",
+          "target": "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+          "top10": [
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 53.6,
+          "rank": 1
+        },
+        {
+          "query": "退回商品需要把哪些东西一起交回",
+          "target": "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+          "top10": [
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 55.7,
+          "rank": 1
+        },
+        {
+          "query": "退货单提交后什么时候还可以撤销",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 56.1,
+          "rank": 1
+        },
+        {
+          "query": "同一商品的售后正在处理中还要重新申请吗",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 59.6,
+          "rank": 2
+        },
+        {
+          "query": "申请退货在哪里选具体商品",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 50.0,
+          "rank": 1
+        },
+        {
+          "query": "退货原因填完后还需要执行哪一步",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 53.8,
+          "rank": 1
+        },
+        {
+          "query": "退货仓库验收后店铺什么时候发起退款",
+          "target": "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+          "top10": [
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 56.1,
+          "rank": 1
+        },
+        {
+          "query": "我退的钱会到哪个账户",
+          "target": "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+          "top10": [
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 49.1,
+          "rank": 1
+        },
+        {
+          "query": "最终退款到账时间受什么影响",
+          "target": "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+          "top10": [
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 56.0,
+          "rank": 1
+        },
+        {
+          "query": "同一订单分开寄的包裹要查几个运单",
+          "target": "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+          "top10": [
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 53.2,
+          "rank": 1
+        },
+        {
+          "query": "我的订单里点哪个入口能跟踪快递",
+          "target": "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+          "top10": [
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0"
+          ],
+          "ms": 58.6,
+          "rank": 1
+        },
+        {
+          "query": "订单列表一片空白时该检查哪些条件",
+          "target": "faq:help:v1:8c1d7913c005493ca764:0",
+          "top10": [
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 62.2,
+          "rank": 1
+        },
+        {
+          "query": "查不到之前买的东西需要核对哪个账号",
+          "target": "faq:help:v1:8c1d7913c005493ca764:0",
+          "top10": [
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 51.8,
+          "rank": 1
+        },
+        {
+          "query": "订单筛选条件没问题但仍没记录找谁帮忙",
+          "target": "faq:help:v1:8c1d7913c005493ca764:0",
+          "top10": [
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0"
+          ],
+          "ms": 62.5,
+          "rank": 1
+        },
+        {
+          "query": "蓝牙显示已连上却静音要先查哪个输出",
+          "target": "faq:help:v1:75100af844e086a75f7c:0",
+          "top10": [
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0"
+          ],
+          "ms": 62.9,
+          "rank": 1
+        },
+        {
+          "query": "耳机连好了没声音要调哪种音量",
+          "target": "faq:help:v1:75100af844e086a75f7c:0",
+          "top10": [
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 54.6,
+          "rank": 1
+        },
+        {
+          "query": "媒体音量正常耳机仍然无声还可以试什么",
+          "target": "faq:help:v1:75100af844e086a75f7c:0",
+          "top10": [
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 55.9,
+          "rank": 1
+        },
+        {
+          "query": "发货前想改收件地址在哪里操作",
+          "target": "faq:help:v1:ccabd747343fc4b174c8:0",
+          "top10": [
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0"
+          ],
+          "ms": 60.4,
+          "rank": 1
+        },
+        {
+          "query": "快递已经发出后想拦截该联系谁",
+          "target": "faq:help:v1:ccabd747343fc4b174c8:0",
+          "top10": [
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 58.9,
+          "rank": 1
+        },
+        {
+          "query": "待发货状态能看到改地址的入口吗",
+          "target": "faq:help:v1:ccabd747343fc4b174c8:0",
+          "top10": [
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 54.7,
+          "rank": 1
+        },
+        {
+          "query": "订单处于什么状态才可以申请电子票据",
+          "target": "faq:help:v1:43c074d61fa6099b2eaa:0",
+          "top10": [
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 57.9,
+          "rank": 1
+        },
+        {
+          "query": "开票前要核对哪两项信息",
+          "target": "faq:help:v1:43c074d61fa6099b2eaa:0",
+          "top10": [
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 53.6,
+          "rank": 1
+        },
+        {
+          "query": "电子发票申请入口在什么位置",
+          "target": "faq:help:v1:43c074d61fa6099b2eaa:0",
+          "top10": [
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 50.1,
+          "rank": 1
+        },
+        {
+          "query": "我想跟踪售后处理结果应该进入哪个菜单",
+          "target": "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+          "top10": [
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 54.6,
+          "rank": 1
+        },
+        {
+          "query": "退款及售后里按什么查某一笔申请",
+          "target": "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+          "top10": [
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 56.5,
+          "rank": 1
+        },
+        {
+          "query": "查看耳机退货处理进度要先打开哪一页",
+          "target": "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+          "top10": [
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 56.3,
+          "rank": 2
+        }
+      ]
+    },
+    "rrf": {
+      "summary": {
+        "n": 60,
+        "short": 0,
+        "hits": 60,
+        "mrr10": 0.9389,
+        "p95_ms": 62.0,
+        "median_ms": 55.4
+      },
+      "rows": [
+        {
+          "query": "商家审核前想撤回售后单从哪里操作",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 57.5,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Air S 普通播放带盒总时长是多少",
+          "target": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 61.8,
+          "rank": 1
+        },
+        {
+          "query": "打开 ANC 后 Air S 连充电仓共可用几小时",
+          "target": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 56.7,
+          "rank": 1
+        },
+        {
+          "query": "Air S 官方测试续航采用多大音量",
+          "target": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 61.7,
+          "rank": 2
+        },
+        {
+          "query": "给 S 款耳机补电要用什么线",
+          "target": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:8c1d7913c005493ca764:0"
+          ],
+          "ms": 173.1,
+          "rank": 2
+        },
+        {
+          "query": "Air S 总共提供哪几种听音模式",
+          "target": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 57.0,
+          "rank": 1
+        },
+        {
+          "query": "我戴 Air S 坐车怕错过报站应该选哪个档",
+          "target": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 51.8,
+          "rank": 3
+        },
+        {
+          "query": "听澜 S 通勤隔绝噪声建议用哪档",
+          "target": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0"
+          ],
+          "ms": 55.6,
+          "rank": 1
+        },
+        {
+          "query": "S 款触控区要按几秒才会换模式",
+          "target": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 52.6,
+          "rank": 1
+        },
+        {
+          "query": "Air S 第一次配对要按哪个按钮",
+          "target": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0"
+          ],
+          "ms": 53.2,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Air S 添加新设备之前需要做什么",
+          "target": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 53.1,
+          "rank": 1
+        },
+        {
+          "query": "初次连接 S 款时搜索哪个蓝牙名称",
+          "target": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 51.4,
+          "rank": 1
+        },
+        {
+          "query": "Air S 配对键应该持续按多长时间",
+          "target": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 55.0,
+          "rank": 1
+        },
+        {
+          "query": "Air S 出厂戴的是多大的耳塞",
+          "target": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0"
+          ],
+          "ms": 52.6,
+          "rank": 1
+        },
+        {
+          "query": "S 款包装里备了几种耳塞规格",
+          "target": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 59.9,
+          "rank": 1
+        },
+        {
+          "query": "买听澜 Air S 会附送充电线吗",
+          "target": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0"
+          ],
+          "ms": 62.0,
+          "rank": 1
+        },
+        {
+          "query": "Air S 到手开箱都有哪些东西",
+          "target": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0"
+          ],
+          "ms": 57.8,
+          "rank": 1
+        },
+        {
+          "query": "Air Lite 不带充电仓能连续听几个小时",
+          "target": "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0"
+          ],
+          "ms": 63.4,
+          "rank": 1
+        },
+        {
+          "query": "Lite 的充电盒是什么插口",
+          "target": "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0"
+          ],
+          "ms": 55.2,
+          "rank": 2
+        },
+        {
+          "query": "听澜 Lite 做电量测试时音量开到了多少",
+          "target": "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 59.7,
+          "rank": 1
+        },
+        {
+          "query": "Air Lite 通话降噪改善谁听到的声音",
+          "target": "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 60.6,
+          "rank": 1
+        },
+        {
+          "query": "Lite 有让外界声音传进来的模式吗",
+          "target": "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 50.6,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Lite 在电话中能否削减背景噪音",
+          "target": "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 51.1,
+          "rank": 2
+        },
+        {
+          "query": "Lite 从手机换到电脑前需要做什么",
+          "target": "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 54.7,
+          "rank": 1
+        },
+        {
+          "query": "电脑版蓝牙搜索 Lite 时列表里的名字是什么",
+          "target": "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 61.5,
+          "rank": 1
+        },
+        {
+          "query": "Air Lite 一次允许几台设备在线",
+          "target": "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 51.0,
+          "rank": 1
+        },
+        {
+          "query": "Lite 耳塞可以拆下来换吗",
+          "target": "product:air-lite:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0"
+          ],
+          "ms": 51.9,
+          "rank": 1
+        },
+        {
+          "query": "Air Lite 是半入耳还是全入耳",
+          "target": "product:air-lite:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 52.6,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Lite 包装里有充电盒和线吗",
+          "target": "product:air-lite:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 58.1,
+          "rank": 1
+        },
+        {
+          "query": "签收当天算退货期第一天吗",
+          "target": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "top10": [
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 57.8,
+          "rank": 1
+        },
+        {
+          "query": "申请截止按哪一个时区判断",
+          "target": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "top10": [
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0"
+          ],
+          "ms": 51.7,
+          "rank": 1
+        },
+        {
+          "query": "无理由申请最后一天几点关门",
+          "target": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "top10": [
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0"
+          ],
+          "ms": 55.4,
+          "rank": 1
+        },
+        {
+          "query": "店家以什么记录判定退货起始日",
+          "target": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "top10": [
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 59.2,
+          "rank": 1
+        },
+        {
+          "query": "无理由寄回时对耳机外观有何要求",
+          "target": "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+          "top10": [
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 56.7,
+          "rank": 1
+        },
+        {
+          "query": "怀疑质量问题可以走自动退货吗",
+          "target": "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+          "top10": [
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 49.8,
+          "rank": 1
+        },
+        {
+          "query": "退回商品需要把哪些东西一起交回",
+          "target": "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+          "top10": [
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 59.1,
+          "rank": 1
+        },
+        {
+          "query": "退货单提交后什么时候还可以撤销",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 57.3,
+          "rank": 1
+        },
+        {
+          "query": "同一商品的售后正在处理中还要重新申请吗",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 53.1,
+          "rank": 2
+        },
+        {
+          "query": "申请退货在哪里选具体商品",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 55.4,
+          "rank": 1
+        },
+        {
+          "query": "退货原因填完后还需要执行哪一步",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 59.5,
+          "rank": 1
+        },
+        {
+          "query": "退货仓库验收后店铺什么时候发起退款",
+          "target": "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+          "top10": [
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 59.3,
+          "rank": 1
+        },
+        {
+          "query": "我退的钱会到哪个账户",
+          "target": "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+          "top10": [
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 52.8,
+          "rank": 2
+        },
+        {
+          "query": "最终退款到账时间受什么影响",
+          "target": "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+          "top10": [
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0"
+          ],
+          "ms": 59.4,
+          "rank": 1
+        },
+        {
+          "query": "同一订单分开寄的包裹要查几个运单",
+          "target": "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+          "top10": [
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0"
+          ],
+          "ms": 49.1,
+          "rank": 1
+        },
+        {
+          "query": "我的订单里点哪个入口能跟踪快递",
+          "target": "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+          "top10": [
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0"
+          ],
+          "ms": 49.3,
+          "rank": 1
+        },
+        {
+          "query": "订单列表一片空白时该检查哪些条件",
+          "target": "faq:help:v1:8c1d7913c005493ca764:0",
+          "top10": [
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0"
+          ],
+          "ms": 59.2,
+          "rank": 1
+        },
+        {
+          "query": "查不到之前买的东西需要核对哪个账号",
+          "target": "faq:help:v1:8c1d7913c005493ca764:0",
+          "top10": [
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 55.9,
+          "rank": 1
+        },
+        {
+          "query": "订单筛选条件没问题但仍没记录找谁帮忙",
+          "target": "faq:help:v1:8c1d7913c005493ca764:0",
+          "top10": [
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0"
+          ],
+          "ms": 54.7,
+          "rank": 1
+        },
+        {
+          "query": "蓝牙显示已连上却静音要先查哪个输出",
+          "target": "faq:help:v1:75100af844e086a75f7c:0",
+          "top10": [
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0"
+          ],
+          "ms": 63.2,
+          "rank": 1
+        },
+        {
+          "query": "耳机连好了没声音要调哪种音量",
+          "target": "faq:help:v1:75100af844e086a75f7c:0",
+          "top10": [
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 58.1,
+          "rank": 1
+        },
+        {
+          "query": "媒体音量正常耳机仍然无声还可以试什么",
+          "target": "faq:help:v1:75100af844e086a75f7c:0",
+          "top10": [
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 57.4,
+          "rank": 1
+        },
+        {
+          "query": "发货前想改收件地址在哪里操作",
+          "target": "faq:help:v1:ccabd747343fc4b174c8:0",
+          "top10": [
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0"
+          ],
+          "ms": 53.3,
+          "rank": 1
+        },
+        {
+          "query": "快递已经发出后想拦截该联系谁",
+          "target": "faq:help:v1:ccabd747343fc4b174c8:0",
+          "top10": [
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 51.3,
+          "rank": 1
+        },
+        {
+          "query": "待发货状态能看到改地址的入口吗",
+          "target": "faq:help:v1:ccabd747343fc4b174c8:0",
+          "top10": [
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 52.0,
+          "rank": 1
+        },
+        {
+          "query": "订单处于什么状态才可以申请电子票据",
+          "target": "faq:help:v1:43c074d61fa6099b2eaa:0",
+          "top10": [
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 48.9,
+          "rank": 1
+        },
+        {
+          "query": "开票前要核对哪两项信息",
+          "target": "faq:help:v1:43c074d61fa6099b2eaa:0",
+          "top10": [
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 55.2,
+          "rank": 1
+        },
+        {
+          "query": "电子发票申请入口在什么位置",
+          "target": "faq:help:v1:43c074d61fa6099b2eaa:0",
+          "top10": [
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 55.2,
+          "rank": 1
+        },
+        {
+          "query": "我想跟踪售后处理结果应该进入哪个菜单",
+          "target": "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+          "top10": [
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0"
+          ],
+          "ms": 59.3,
+          "rank": 1
+        },
+        {
+          "query": "退款及售后里按什么查某一笔申请",
+          "target": "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+          "top10": [
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0"
+          ],
+          "ms": 53.5,
+          "rank": 1
+        },
+        {
+          "query": "查看耳机退货处理进度要先打开哪一页",
+          "target": "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+          "top10": [
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 54.6,
+          "rank": 1
+        }
+      ]
+    },
+    "rerank": {
+      "summary": {
+        "n": 60,
+        "short": 0,
+        "hits": 60,
+        "mrr10": 0.9917,
+        "p95_ms": 1612.3,
+        "median_ms": 1249.8000000000002
+      },
+      "rows": [
+        {
+          "query": "商家审核前想撤回售后单从哪里操作",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 1239.2,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Air S 普通播放带盒总时长是多少",
+          "target": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 1277.9,
+          "rank": 1
+        },
+        {
+          "query": "打开 ANC 后 Air S 连充电仓共可用几小时",
+          "target": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 1311.1,
+          "rank": 1
+        },
+        {
+          "query": "Air S 官方测试续航采用多大音量",
+          "target": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 1196.9,
+          "rank": 1
+        },
+        {
+          "query": "给 S 款耳机补电要用什么线",
+          "target": "product:air-s:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "faq:help:v1:8c1d7913c005493ca764:0"
+          ],
+          "ms": 1225.9,
+          "rank": 1
+        },
+        {
+          "query": "Air S 总共提供哪几种听音模式",
+          "target": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 1215.6,
+          "rank": 1
+        },
+        {
+          "query": "我戴 Air S 坐车怕错过报站应该选哪个档",
+          "target": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0"
+          ],
+          "ms": 1258.3,
+          "rank": 1
+        },
+        {
+          "query": "听澜 S 通勤隔绝噪声建议用哪档",
+          "target": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0"
+          ],
+          "ms": 1334.0,
+          "rank": 1
+        },
+        {
+          "query": "S 款触控区要按几秒才会换模式",
+          "target": "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0"
+          ],
+          "ms": 1218.3,
+          "rank": 1
+        },
+        {
+          "query": "Air S 第一次配对要按哪个按钮",
+          "target": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0"
+          ],
+          "ms": 1143.7,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Air S 添加新设备之前需要做什么",
+          "target": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:8c1d7913c005493ca764:0"
+          ],
+          "ms": 1248.4,
+          "rank": 1
+        },
+        {
+          "query": "初次连接 S 款时搜索哪个蓝牙名称",
+          "target": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0"
+          ],
+          "ms": 1301.7,
+          "rank": 1
+        },
+        {
+          "query": "Air S 配对键应该持续按多长时间",
+          "target": "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 1180.8,
+          "rank": 1
+        },
+        {
+          "query": "Air S 出厂戴的是多大的耳塞",
+          "target": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 1167.3,
+          "rank": 1
+        },
+        {
+          "query": "S 款包装里备了几种耳塞规格",
+          "target": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 1224.3,
+          "rank": 1
+        },
+        {
+          "query": "买听澜 Air S 会附送充电线吗",
+          "target": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0"
+          ],
+          "ms": 1211.2,
+          "rank": 1
+        },
+        {
+          "query": "Air S 到手开箱都有哪些东西",
+          "target": "product:air-s:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 1224.7,
+          "rank": 1
+        },
+        {
+          "query": "Air Lite 不带充电仓能连续听几个小时",
+          "target": "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 1264.1,
+          "rank": 1
+        },
+        {
+          "query": "Lite 的充电盒是什么插口",
+          "target": "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:8c1d7913c005493ca764:0"
+          ],
+          "ms": 1124.1,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Lite 做电量测试时音量开到了多少",
+          "target": "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+          "top10": [
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 1338.4,
+          "rank": 1
+        },
+        {
+          "query": "Air Lite 通话降噪改善谁听到的声音",
+          "target": "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 1195.6,
+          "rank": 1
+        },
+        {
+          "query": "Lite 有让外界声音传进来的模式吗",
+          "target": "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0"
+          ],
+          "ms": 1217.2,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Lite 在电话中能否削减背景噪音",
+          "target": "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+          "top10": [
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0"
+          ],
+          "ms": 1214.6,
+          "rank": 1
+        },
+        {
+          "query": "Lite 从手机换到电脑前需要做什么",
+          "target": "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 1130.2,
+          "rank": 1
+        },
+        {
+          "query": "电脑版蓝牙搜索 Lite 时列表里的名字是什么",
+          "target": "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "faq:help:v1:8c1d7913c005493ca764:0"
+          ],
+          "ms": 1285.6,
+          "rank": 1
+        },
+        {
+          "query": "Air Lite 一次允许几台设备在线",
+          "target": "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+          "top10": [
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 1231.3,
+          "rank": 1
+        },
+        {
+          "query": "Lite 耳塞可以拆下来换吗",
+          "target": "product:air-lite:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0"
+          ],
+          "ms": 1121.6,
+          "rank": 1
+        },
+        {
+          "query": "Air Lite 是半入耳还是全入耳",
+          "target": "product:air-lite:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 1283.5,
+          "rank": 1
+        },
+        {
+          "query": "听澜 Lite 包装里有充电盒和线吗",
+          "target": "product:air-lite:v1:001d0fc8172a5534dc64:0",
+          "top10": [
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0"
+          ],
+          "ms": 1218.5,
+          "rank": 1
+        },
+        {
+          "query": "签收当天算退货期第一天吗",
+          "target": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "top10": [
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 1271.7,
+          "rank": 1
+        },
+        {
+          "query": "申请截止按哪一个时区判断",
+          "target": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "top10": [
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 1206.7,
+          "rank": 1
+        },
+        {
+          "query": "无理由申请最后一天几点关门",
+          "target": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "top10": [
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 1067.0,
+          "rank": 1
+        },
+        {
+          "query": "店家以什么记录判定退货起始日",
+          "target": "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+          "top10": [
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 1311.0,
+          "rank": 1
+        },
+        {
+          "query": "无理由寄回时对耳机外观有何要求",
+          "target": "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+          "top10": [
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 1304.7,
+          "rank": 1
+        },
+        {
+          "query": "怀疑质量问题可以走自动退货吗",
+          "target": "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+          "top10": [
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 1127.2,
+          "rank": 1
+        },
+        {
+          "query": "退回商品需要把哪些东西一起交回",
+          "target": "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+          "top10": [
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:8c1d7913c005493ca764:0"
+          ],
+          "ms": 1233.3,
+          "rank": 1
+        },
+        {
+          "query": "退货单提交后什么时候还可以撤销",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 1257.2,
+          "rank": 1
+        },
+        {
+          "query": "同一商品的售后正在处理中还要重新申请吗",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 1186.1,
+          "rank": 1
+        },
+        {
+          "query": "申请退货在哪里选具体商品",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 1176.5,
+          "rank": 2
+        },
+        {
+          "query": "退货原因填完后还需要执行哪一步",
+          "target": "policy:returns:v2:cc1326b8da40169439d1:0",
+          "top10": [
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 1152.9,
+          "rank": 1
+        },
+        {
+          "query": "退货仓库验收后店铺什么时候发起退款",
+          "target": "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+          "top10": [
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 1299.4,
+          "rank": 1
+        },
+        {
+          "query": "我退的钱会到哪个账户",
+          "target": "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+          "top10": [
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 1251.2,
+          "rank": 1
+        },
+        {
+          "query": "最终退款到账时间受什么影响",
+          "target": "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+          "top10": [
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 1322.7,
+          "rank": 1
+        },
+        {
+          "query": "同一订单分开寄的包裹要查几个运单",
+          "target": "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+          "top10": [
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 1881.2,
+          "rank": 1
+        },
+        {
+          "query": "我的订单里点哪个入口能跟踪快递",
+          "target": "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+          "top10": [
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 1967.4,
+          "rank": 1
+        },
+        {
+          "query": "订单列表一片空白时该检查哪些条件",
+          "target": "faq:help:v1:8c1d7913c005493ca764:0",
+          "top10": [
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0"
+          ],
+          "ms": 1519.4,
+          "rank": 1
+        },
+        {
+          "query": "查不到之前买的东西需要核对哪个账号",
+          "target": "faq:help:v1:8c1d7913c005493ca764:0",
+          "top10": [
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 1261.8,
+          "rank": 1
+        },
+        {
+          "query": "订单筛选条件没问题但仍没记录找谁帮忙",
+          "target": "faq:help:v1:8c1d7913c005493ca764:0",
+          "top10": [
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 1287.9,
+          "rank": 1
+        },
+        {
+          "query": "蓝牙显示已连上却静音要先查哪个输出",
+          "target": "faq:help:v1:75100af844e086a75f7c:0",
+          "top10": [
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0"
+          ],
+          "ms": 1612.3,
+          "rank": 1
+        },
+        {
+          "query": "耳机连好了没声音要调哪种音量",
+          "target": "faq:help:v1:75100af844e086a75f7c:0",
+          "top10": [
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 1478.3,
+          "rank": 1
+        },
+        {
+          "query": "媒体音量正常耳机仍然无声还可以试什么",
+          "target": "faq:help:v1:75100af844e086a75f7c:0",
+          "top10": [
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-s:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:001d0fc8172a5534dc64:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:8c1d7913c005493ca764:0"
+          ],
+          "ms": 1609.3,
+          "rank": 1
+        },
+        {
+          "query": "发货前想改收件地址在哪里操作",
+          "target": "faq:help:v1:ccabd747343fc4b174c8:0",
+          "top10": [
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0"
+          ],
+          "ms": 1382.7,
+          "rank": 1
+        },
+        {
+          "query": "快递已经发出后想拦截该联系谁",
+          "target": "faq:help:v1:ccabd747343fc4b174c8:0",
+          "top10": [
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:75100af844e086a75f7c:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 1197.8,
+          "rank": 1
+        },
+        {
+          "query": "待发货状态能看到改地址的入口吗",
+          "target": "faq:help:v1:ccabd747343fc4b174c8:0",
+          "top10": [
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-lite:v1:49d4725c9eba6df2bfbb:0",
+            "product:air-s:v1:001d0fc8172a5534dc64:0"
+          ],
+          "ms": 1219.8,
+          "rank": 1
+        },
+        {
+          "query": "订单处于什么状态才可以申请电子票据",
+          "target": "faq:help:v1:43c074d61fa6099b2eaa:0",
+          "top10": [
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 1254.8,
+          "rank": 1
+        },
+        {
+          "query": "开票前要核对哪两项信息",
+          "target": "faq:help:v1:43c074d61fa6099b2eaa:0",
+          "top10": [
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 1218.6,
+          "rank": 1
+        },
+        {
+          "query": "电子发票申请入口在什么位置",
+          "target": "faq:help:v1:43c074d61fa6099b2eaa:0",
+          "top10": [
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "product:air-lite:v1:0135a483d8248d2cbcd5:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 1297.4,
+          "rank": 1
+        },
+        {
+          "query": "我想跟踪售后处理结果应该进入哪个菜单",
+          "target": "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+          "top10": [
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0"
+          ],
+          "ms": 1524.5,
+          "rank": 1
+        },
+        {
+          "query": "退款及售后里按什么查某一笔申请",
+          "target": "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+          "top10": [
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:43c074d61fa6099b2eaa:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "product:air-s:v1:b25a2ec2491f2f30dfc7:0",
+            "product:air-s:v1:49d4725c9eba6df2bfbb:0"
+          ],
+          "ms": 1509.5,
+          "rank": 1
+        },
+        {
+          "query": "查看耳机退货处理进度要先打开哪一页",
+          "target": "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+          "top10": [
+            "faq:help:v1:01d8e2f2a07fa2ec77d1:0",
+            "policy:returns:v2:644b1e5eb03f99eb6f7a:0",
+            "faq:help:v1:e5c8c2a39f0be9d3ad7d:0",
+            "policy:returns:v2:cc1326b8da40169439d1:0",
+            "policy:returns:v2:cdb69f2c5e8abd729c27:0",
+            "policy:returns:v2:fdbd73027c3a15dfd5b6:0",
+            "faq:help:v1:8c1d7913c005493ca764:0",
+            "faq:help:v1:ccabd747343fc4b174c8:0",
+            "product:air-lite:v1:b25a2ec2491f2f30dfc7:0",
+            "faq:help:v1:75100af844e086a75f7c:0"
+          ],
+          "ms": 2035.8,
+          "rank": 1
+        }
+      ]
+    }
+  }
+}

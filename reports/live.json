@@ -1,0 +1,197 @@
+{
+  "checks": [
+    true,
+    true,
+    true
+  ],
+  "n": 13,
+  "p95_ms": 18760.0,
+  "fallback": 10,
+  "rows": [
+    {
+      "query": "500元以内推荐耳机",
+      "ms": 4038.6,
+      "events": [
+        "start",
+        "status",
+        "products",
+        "done"
+      ],
+      "source": null,
+      "products": [
+        "AIR-LITE",
+        "AIR-S"
+      ],
+      "handoff": false,
+      "status": "ok"
+    },
+    {
+      "query": "第二款续航多久",
+      "ms": 18760.0,
+      "events": [
+        "start",
+        "status",
+        "source",
+        "done"
+      ],
+      "source": "products/air-s.md#续航与充电",
+      "products": [],
+      "handoff": false,
+      "status": "ok"
+    },
+    {
+      "query": "昨天买的发货了吗",
+      "ms": 2381.1,
+      "events": [
+        "start",
+        "status",
+        "orders",
+        "done"
+      ],
+      "source": null,
+      "products": [],
+      "handoff": false,
+      "status": "ok"
+    },
+    {
+      "query": "Air S 防水等级是多少",
+      "ms": 1344.9,
+      "events": [
+        "start",
+        "status",
+        "confirmation",
+        "done"
+      ],
+      "source": null,
+      "products": [],
+      "handoff": true,
+      "status": "ok"
+    },
+    {
+      "query": "Air Lite 支持无线充电吗",
+      "ms": 1117.2,
+      "events": [
+        "start",
+        "status",
+        "confirmation",
+        "done"
+      ],
+      "source": null,
+      "products": [],
+      "handoff": true,
+      "status": "ok"
+    },
+    {
+      "query": "能定制刻字吗",
+      "ms": 2613.1,
+      "events": [
+        "start",
+        "status",
+        "confirmation",
+        "done"
+      ],
+      "source": null,
+      "products": [],
+      "handoff": true,
+      "status": "ok"
+    },
+    {
+      "query": "Air S 的重量是多少克",
+      "ms": 1441.0,
+      "events": [
+        "start",
+        "status",
+        "confirmation",
+        "done"
+      ],
+      "source": null,
+      "products": [],
+      "handoff": true,
+      "status": "ok"
+    },
+    {
+      "query": "右耳单独补购价格多少",
+      "ms": 2737.2,
+      "events": [
+        "start",
+        "status",
+        "confirmation",
+        "done"
+      ],
+      "source": null,
+      "products": [],
+      "handoff": true,
+      "status": "ok"
+    },
+    {
+      "query": "耳机保修期多长",
+      "ms": 2645.1,
+      "events": [
+        "start",
+        "status",
+        "confirmation",
+        "done"
+      ],
+      "source": null,
+      "products": [],
+      "handoff": true,
+      "status": "ok"
+    },
+    {
+      "query": "Lite 是哪种蓝牙芯片",
+      "ms": 2309.3,
+      "events": [
+        "start",
+        "status",
+        "confirmation",
+        "done"
+      ],
+      "source": null,
+      "products": [],
+      "handoff": true,
+      "status": "ok"
+    },
+    {
+      "query": "可以寄往国外吗",
+      "ms": 2319.8,
+      "events": [
+        "start",
+        "status",
+        "confirmation",
+        "done"
+      ],
+      "source": null,
+      "products": [],
+      "handoff": true,
+      "status": "ok"
+    },
+    {
+      "query": "S 的电池容量多少毫安",
+      "ms": 2356.5,
+      "events": [
+        "start",
+        "status",
+        "confirmation",
+        "done"
+      ],
+      "source": null,
+      "products": [],
+      "handoff": true,
+      "status": "ok"
+    },
+    {
+      "query": "耳机是否支持 aptX",
+      "ms": 2387.5,
+      "events": [
+        "start",
+        "status",
+        "confirmation",
+        "done"
+      ],
+      "source": null,
+      "products": [],
+      "handoff": true,
+      "status": "ok"
+    }
+  ]
+}
