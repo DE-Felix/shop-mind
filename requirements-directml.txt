@@ -1,0 +1,5 @@
+# Windows x64, Python 3.12. Install after requirements.lock.
+onnxruntime-directml==1.24.4
+onnx==1.24.0
+ml-dtypes==0.7.0
+flatbuffers==26.12.11

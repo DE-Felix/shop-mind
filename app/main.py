@@ -1,10 +1,13 @@
+import asyncio
 from contextlib import asynccontextmanager
 
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
 
+from app import config, warmup
 from app.api.chat import router
 from app.database.mysql import create_db, metadata
+from app.rag.reranker import backend_name
 
 
 @asynccontextmanager
@@ -13,7 +16,14 @@ async def lifespan(app):
     try:
         metadata.create_all(engine)
         app.state.engine = engine
-        yield
+        app.state.models = {}
+        task = asyncio.create_task(warmup.serve(app.state.models)) if config.WARMUP else None
+        try:
+            yield
+        finally:
+            if task:
+                task.cancel()
+                await asyncio.gather(task, return_exceptions=True)
     finally:
         engine.dispose()
 
@@ -29,3 +39,10 @@ app.add_middleware(
     max_age=600,
 )
 app.include_router(router)
+
+
+@app.get("/health/models")
+def model_status(request: Request):
+    """最近一次预热结果及当前精排引擎，不主动触发模型加载。"""
+    return {"warmup_enabled": config.WARMUP, "warmup": request.app.state.models,
+            "reranker_device": backend_name()}

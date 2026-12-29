@@ -2,8 +2,10 @@
 
 import re
 
-from app.services.order_service import order_rows
-from app.services.return_service import Ineligible, inspect_item
+from app.agent.quick_queries import order_query, reply
+from app.memory import long_term
+from app.memory.session_state import ORDER_NUMBER, switch_topic, topic_for
+from app.services.return_service import return_options
 from app.services.ticket_service import preview
 
 
@@ -19,35 +21,58 @@ def route(engine, user, context, question):
     # 任意新问题都会使旧确认失效，防止换单、换话题后仍可执行历史按钮。
     previous = state.pop("confirmation", None)
     choices = state.pop("return_choices", [])
-    if question in ("取消", "取消申请", "取消退货") and (previous or choices):
-        return [("delta", {"text": "已取消本次操作，没有提交申请。"})]
+    q = question.strip(" 。！？?")
+    if q in ("会话摘要", "查看会话摘要", "总结本次对话"):
+        # 摘要会同时展示多个话题，不把这条回答回填到后续模型消息。
+        state["topic"] = "summary"
+        state["topic_turns"] = 0
+        summary = state.get("summary", {})
+        return reply("本次会话摘要：\n" + "\n".join(summary.values()) if summary else "本次会话还没有可总结的业务记录。")
+    if q in ("你好", "您好", "你好呀", "在吗"):
+        switch_topic(state, "greeting")
+        return reply("你好，我可以帮你选耳机、查物流或办理售后。")
+    result = long_term.command(engine, user, context, question)
+    if result:
+        switch_topic(state, "memory")
+        return reply(result)
+    if q in ("取消", "取消申请", "取消选择", "取消退货") or re.search(
+            r"(?:不|别|不用|不想|不要|不打算|不需要|放弃|取消)(?:申请|办理)?退货|不退了", q):
+        state.pop("pending", None)
+        if not re.search("物流|快递|发货", q):
+            return reply("已退出当前选择或预览，不会提交新申请。已提交的申请不受影响。")
+        q = re.split(r"[,，。]", q)[-1]
     if re.search(r"^(?:请|帮我|我要|我想)?(?:转|联系|找)?人工", question):
+        switch_topic(state, "support")
         if previous and previous["kind"] == "ticket":
             details = previous["details"]
             return handoff(state, details["summary"], details["steps"])
         last = next((m["content"] for m in reversed(context.history) if m["role"] == "user"), "")
         return handoff(state, question if len(question) > 6 else last or question, ["顾客主动要求人工协助"])
-    number = re.search(r"\b([a-zA-Z]\d{4,})\b", question, re.ASCII)
-    if not (re.search(r"耳机能退吗|能退货吗|可以退吗|还能退吗|^(?:申请|我要|办理|帮我|我想|想)?(?:申请)?退货|退货申请$|退货$",
-                      question) or (number and (choices or "退" in question))):
+    number = ORDER_NUMBER.search(q)
+    choosing = choices and re.fullmatch(r"(?:我选|选择|订单)?\s*[A-Za-z]\d{4,}", q)
+    topic = "return" if choosing else topic_for(q)
+    if not topic and state.get("pending") and re.search("第.+个", q):
+        topic = "order"
+    switch_topic(state, topic)
+    if topic == "order":
+        return order_query(engine, user, state, q)
+    if topic == "policy" and re.search("流程|怎样|怎么|如何", q):
+        return reply("发送“退货”查询可申请的商品，选择商品并填写原因，核对摘要后点击确认提交。")
+    applying = re.fullmatch(r"(?:请|麻烦)?(?:我要|帮我|我想|想|给我)?(?:申请|办理)?退货(?:申请)?(?:\s*[a-zA-Z]\d{4,})?", q)
+    eligibility = re.search(r"(?:能|可以)退(?:货)?吗", q)
+    if topic != "return" or not (choosing or applying or eligibility or
+                                 (number and re.search("能退|可以退|退货$", q))):
         return None
     order_id = number[1].upper() if number else None
     with engine.connect() as conn:
-        rows = order_rows(conn, user, order_id)
-        options = []
-        for order in rows:
-            for item in order["items"]:
-                oid, sku = order["order_id"], item["sku_id"]
-                try:
-                    option = inspect_item(conn, user, oid, sku)
-                except Ineligible as exc:
-                    option = dict(order_id=oid, sku_id=sku, name=item["name"],
-                                  color=item["color"], blocked=str(exc))
-                options.append(option)
-    state["return_choices"] = [o for o in options if "blocked" not in o]
-    result = [("return_options", options)]
-    if not rows:
+        options = return_options(conn, user, order_id)
+    result = [("return_options", options or [])]
+    if options is None:
         return result + [("delta", {"text": "当前账号未找到对应订单，请核对订单号。"})]
+    if not options:
+        reason = "当前订单缺少商品明细，暂时无法自助退货。"
+        return result + [("delta", {"text": reason})] + handoff(state, question, [reason])
+    state["return_choices"] = [o for o in options if "blocked" not in o]
     if not state["return_choices"]:
         return result + [("delta", {"text": options[0]["blocked"]})] + handoff(
             state, question, ["已核对本人订单、签收状态及售后资格", options[0]["blocked"]])

@@ -5,7 +5,7 @@ from sqlalchemy import select
 from app.database.mysql import items, orders, products, skus
 
 
-def order_rows(conn, user_id, order_id=None, *, day=None):
+def recent_orders(user_id, order_id=None, *, day=None):
     query = select(orders).where(orders.c.user_id == user_id)
     if order_id is not None:
         query = query.where(orders.c.order_id == order_id)
@@ -14,7 +14,11 @@ def order_rows(conn, user_id, order_id=None, *, day=None):
         start = start.astimezone(UTC).replace(tzinfo=None)
         query = query.where(orders.c.created_at >= start,
                             orders.c.created_at < start + timedelta(days=1))
-    query = query.order_by(orders.c.created_at.desc(), orders.c.order_id).limit(20)
+    return query.order_by(orders.c.created_at.desc(), orders.c.order_id).limit(20)
+
+
+def order_rows(conn, user_id, order_id=None, *, day=None):
+    query = recent_orders(user_id, order_id, day=day)
     result = {}
     for order in conn.execute(query).mappings():
         result[order.order_id] = {

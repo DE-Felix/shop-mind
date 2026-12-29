@@ -1,6 +1,9 @@
 from functools import lru_cache
+from threading import Lock
 
 from app.config import DEVICE, EMBEDDING_MODEL
+
+_lock = Lock()
 
 
 @lru_cache(maxsize=1)
@@ -14,5 +17,6 @@ def _model():
 
 
 def encode(texts):
-    return _model().encode(texts, normalize_embeddings=True, batch_size=8,
-                           show_progress_bar=False).tolist()
+    with _lock:
+        return _model().encode(texts, normalize_embeddings=True, batch_size=8,
+                               show_progress_bar=False).tolist()

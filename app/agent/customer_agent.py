@@ -23,7 +23,8 @@ from app.database.mysql import create_db
 def build_agent(engine, *, authenticated_user_id):
     model = ChatOllama(
         base_url=config.OLLAMA_URL, model=config.CHAT_MODEL, reasoning=False,
-        temperature=0, num_ctx=4096, num_predict=512, client_kwargs={"timeout": 90},
+        temperature=0, num_ctx=config.CHAT_CONTEXT, num_predict=512,
+        keep_alive=config.KEEP_ALIVE, client_kwargs={"timeout": 90},
     )
     tools = read_tools(engine, authenticated_user_id=authenticated_user_id)
     return create_agent(

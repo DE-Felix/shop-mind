@@ -5,6 +5,7 @@ from datetime import UTC, datetime, timedelta, timezone
 from sqlalchemy import select
 
 from app.database.mysql import cases, items, orders, products, skus
+from app.services.order_service import recent_orders
 
 BEIJING = timezone(timedelta(hours=8))
 
@@ -26,26 +27,56 @@ def check_window(delivered, now):
     return (day + timedelta(days=7)).isoformat()
 
 
-def inspect_item(conn, user, order_id, sku_id, *, lock=False, now=None):
-    """预览与提交共用规则。提交时按固定顺序锁订单行再查处理中申请。"""
-    query = (select(orders.c.status, orders.c.delivered_at, products.c.product_id,
-                    products.c.name, products.c.category, skus.c.color, items.c.quantity)
-             .select_from(orders.join(items).join(skus).join(products))
-             .where(orders.c.user_id == user, orders.c.order_id == order_id,
-                    items.c.sku_id == sku_id))
-    row = conn.execute(query.with_for_update() if lock else query).first()
-    if not row:
-        raise Ineligible("未找到该订单商品，请检查账号和订单号。")
+def _option(row, active, now):
     if row.status != "已签收":
         raise Ineligible("订单未处于已签收状态，无法办理无理由退货。")
     if row.category != "蓝牙耳机" or row.product_id not in ("AIR-S", "AIR-LITE"):
         raise Ineligible("该品类需要人工核查。")
-    active = select(cases.c.case_id).where(cases.c.active_item == f"{order_id}:{sku_id}")
-    if conn.scalar(active.with_for_update() if lock else active):
+    if active:
         raise Ineligible("该商品已有处理中申请，请查看原申请。")
     deadline = check_window(row.delivered_at, now or datetime.now(UTC))
-    return dict(order_id=order_id, sku_id=sku_id, name=row.name, color=row.color,
+    return dict(order_id=row.order_id, sku_id=row.sku_id, name=row.name, color=row.color,
                 quantity=row.quantity, deadline=deadline)
+
+
+def _item_query(user):
+    return (select(orders.c.order_id, items.c.sku_id, orders.c.status, orders.c.delivered_at,
+                   products.c.product_id, products.c.name, products.c.category,
+                   skus.c.color, items.c.quantity)
+            .select_from(orders.join(items).join(skus).join(products))
+            .where(orders.c.user_id == user))
+
+
+def return_options(conn, user, order_id=None):
+    """按订单限量后批量读取明细和申请。None 表示无订单，空列表表示缺少明细。"""
+    ids = conn.scalars(recent_orders(user, order_id).with_only_columns(orders.c.order_id)).all()
+    if not ids:
+        return None
+    rows = conn.execute(_item_query(user).where(orders.c.order_id.in_(ids))
+                        .order_by(orders.c.created_at.desc(), orders.c.order_id, items.c.sku_id)).all()
+    if not rows:
+        return []
+    keys = [f"{row.order_id}:{row.sku_id}" for row in rows]
+    active = set(conn.scalars(select(cases.c.active_item).where(cases.c.active_item.in_(keys))))
+    now = datetime.now(UTC)
+    options = []
+    for row, key in zip(rows, keys):
+        try:
+            options.append(_option(row, key in active, now))
+        except Ineligible as exc:
+            options.append(dict(order_id=row.order_id, sku_id=row.sku_id, name=row.name,
+                                color=row.color, blocked=str(exc)))
+    return options
+
+
+def inspect_item(conn, user, order_id, sku_id, *, lock=False, now=None):
+    """预览与提交共用规则。提交时按固定顺序锁订单行再查处理中申请。"""
+    query = _item_query(user).where(orders.c.order_id == order_id, items.c.sku_id == sku_id)
+    row = conn.execute(query.with_for_update() if lock else query).first()
+    if not row:
+        raise Ineligible("未找到该订单商品，请检查账号和订单号。")
+    active = select(cases.c.case_id).where(cases.c.active_item == f"{order_id}:{sku_id}")
+    return _option(row, conn.scalar(active.with_for_update() if lock else active), now)
 
 
 def validate(conn, user, data, *, lock=False):

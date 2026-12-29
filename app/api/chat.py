@@ -22,6 +22,7 @@ from app.database.mysql import conversations, messages as chat_messages
 router = APIRouter(prefix="/conversations", tags=["会话"])
 bearer = HTTPBearer(auto_error=False)
 logger = logging.getLogger(__name__)
+GENERATION_TIMEOUT = 210  # 秒，给前端 240 秒的请求时限留出保存和传输时间
 
 
 def authenticate(auth: HTTPAuthorizationCredentials | None = Depends(bearer)):
@@ -84,20 +85,25 @@ async def stream(engine, user, cid, rid, ctx, question):
         events = []
         text = []
         try:
-            async for event, data in generate(engine, user, ctx, question):
-                if event == "delta":
-                    text.append(data["text"])
-                if event == "delta" and events and events[-1][0] == "delta":
-                    events[-1][1]["text"] += data["text"]
-                else:
-                    events.append([event, data.copy()])
-                yield sse(event, data)
+            async with asyncio.timeout(GENERATION_TIMEOUT):
+                async for event, data in generate(engine, user, ctx, question):
+                    if event == "delta":
+                        text.append(data["text"])
+                    if event == "delta" and events and events[-1][0] == "delta":
+                        events[-1][1]["text"] += data["text"]
+                    else:
+                        events.append([event, data.copy()])
+                    yield sse(event, data)
             answer = "".join(text)
             if not answer.strip():
                 raise ValueError("empty answer")
             # 只有保存成功才能发送 done=ok，断流时客户端用原请求号重试。
             await asyncio.to_thread(memory.save_turn, engine, user, cid, rid, ctx,
                                     question, answer, events)
+        except TimeoutError:
+            yield sse("error", {"message": "响应超时，请稍后重试。"})
+            yield sse("done", {"status": "error"})
+            return
         except memory.TurnConflict:
             yield sse("error", {"message": "会话已更新，请刷新历史后重试。"})
             yield sse("done", {"status": "conflict"})

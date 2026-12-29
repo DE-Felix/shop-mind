@@ -6,6 +6,8 @@ from uuid import uuid4
 from sqlalchemy import select
 
 from app.database.mysql import conversations, messages, turns
+from app.memory import long_term
+from app.memory.session_state import summarize
 
 
 class MissingConversation(Exception):
@@ -22,6 +24,7 @@ class Context:
     history: list
     state: dict
     replay: list | None = None
+    preference_change: dict | None = None
 
 
 def create_conversation(engine, user):
@@ -82,6 +85,8 @@ def save_turn(engine, user, cid, rid, context, question, answer, events):
         if (current or 0) != context.revision:
             raise TurnConflict
 
+        if context.preference_change is not None:
+            long_term.commit(conn, user, context.preference_change)
         append_turn(conn, cid, rid, context.state, question, answer, events)
 
 
@@ -93,6 +98,7 @@ def append_turn(conn, cid, rid, state, question, answer, events):
         ))
         return result.inserted_primary_key[0]
 
+    summarize(state, events)
     conn.execute(turns.insert().values(
         conversation_id=cid, request_id=rid, question_id=append("user", question),
         answer_id=append("assistant", answer), state=state, events=events,

@@ -3,8 +3,78 @@
 import re
 from datetime import datetime, timedelta, timezone
 
+ORDER_NUMBER = re.compile(r"\b([a-zA-Z]\d{4,})\b", re.ASCII)
+ORDER_CHOICE = re.compile(r"第([一二三四五六七八九十]|\d+)[笔单个]")
+TOPICS = {"product": "商品咨询", "order": "订单与物流", "return": "退货售后",
+          "policy": "售后政策", "support": "人工服务"}
+
+
+def topic_for(question):
+    if re.search(r"退货(?:政策|规则|条件|期限|要求|流程|怎么|如何)|[七7]天无理由|几天内能退|"
+                 r"(?:怎么|如何|怎样)(?:申请|办理)?退货|(?:咨询|了解)(?:一下)?退货", question):
+        return "policy"
+    if re.search(r"物流|快递|包裹|发货", question):
+        return "order"
+    if re.search(r"退货|退了|能退|可以退|退款|售后", question):
+        return "return"
+    if ORDER_NUMBER.search(question) or re.search(r"订单|这单|这笔|第[一二三四五六七八九十\d]+[笔单]", question):
+        return "order"
+    if re.search(r"耳机|air[ -]?(?:lite|s)|推荐|续航|降噪|库存|有货|蓝牙|充电|多少钱|第.+款|这款|对比", question, re.I):
+        return "product"
+    return None
+
+
+def switch_topic(state, topic):
+    if not topic:
+        return
+    if topic != state.get("topic"):
+        state["topic_turns"] = 0
+    state["topic"] = topic
+    if topic != "order":
+        state.pop("pending", None)
+        state.pop("order_id", None)
+    if topic != "product":
+        for key in ("product", "products", "budget"):
+            state.pop(key, None)
+
+
+def summarize(state, events):
+    """有限字段滚动摘要，按主题覆盖，避免把原话、实时库存或物流状态当成新事实。"""
+    topic = state.get("topic")
+    if topic not in TOPICS:
+        return
+    state["topic_turns"] = state.get("topic_turns", 0) + 1
+    summary = state.setdefault("summary", {})
+    details = []
+    if topic == "product":
+        if "budget" in state:
+            details.append(f"预算 {state['budget']} 元")
+        if state.get("products"):
+            details.append("候选 " + "、".join(p["name"] for p in state["products"][:5]))
+        if state.get("product"):
+            details.append("关注 " + state["product"]["name"])
+    for kind, data in events:
+        if kind == "source":
+            details.append("查阅 " + data["title"][:60])
+        elif kind == "orders":
+            details.append(f"查询过 {len(data)} 笔订单")
+        elif kind == "logistics":
+            details.append(f"查看过订单 {data['order_id']} 的物流")
+        elif kind == "return_options":
+            details.append(f"核对过 {len(data)} 件商品的退货资格")
+        elif kind == "confirmation":
+            details.append("生成过退货预览" if data["kind"] == "return" else "生成过工单预览")
+        elif kind == "receipt":
+            details.append("回执 " + data["status"])
+    summary[topic] = TOPICS[topic] + ("：" + "，".join(details)[:180] if details else "")
+
+
+def position(value):
+    return int(value) if value.isdigit() else "一二三四五六七八九十".index(value) + 1
+
 
 def prepare(question, state):
+    switch_topic(state, topic_for(question))
     today = datetime.now(timezone(timedelta(hours=8))).date()
     hints = []
     budget = re.search(r"(\d+)\s*(?:元|块)?\s*以[内下]", question)
@@ -15,7 +85,7 @@ def prepare(question, state):
     candidates = state.get("products", [])
     ordinal = re.search(r"第([一二三四五六七八九十]|\d+)款", question)
     if ordinal:
-        index = int(ordinal[1]) if ordinal[1].isdigit() else "一二三四五六七八九十".index(ordinal[1]) + 1
+        index = position(ordinal[1])
         if not 1 <= index <= len(candidates):
             return None
         state["product"] = candidates[index - 1]
@@ -32,14 +102,18 @@ def prepare(question, state):
         state.pop("pending", None)
     elif state.get("pending") and state["pending"]["action"] == "choose_order":
         ids = state["pending"]["ids"]
-        choice = re.search(r"第([一二三四五六七八九十]|\d+)[笔单个]", question)
+        choice = ORDER_CHOICE.search(question)
         if choice:
-            n = int(choice[1]) if choice[1].isdigit() else "一二三四五六七八九十".index(choice[1]) + 1
+            n = position(choice[1])
             if not 1 <= n <= len(ids):
                 return None
             hints.append(f"本轮选择订单 {ids[n - 1]}，请重新查询该订单")
         else:
             hints.append(f"待选择订单 {ids}")
+    if state.get("topic_turns", 0) >= 3:
+        summary = state.get("summary", {}).get(state.get("topic"))
+        if summary:
+            hints.append("本话题摘要（仅作背景）" + summary)
     if not hints:
         return question
     return question + "\n【会话上下文】" + "；".join(hints)
@@ -70,6 +144,7 @@ def observe(state, name, args, data):
         return "orders", data
     if name == "get_logistics" and "error" in data:
         state.pop("order_id", None)
+        state.pop("pending", None)
     if name == "get_logistics" and "error" not in data:
         state["order_id"] = args["order_id"]
         state.pop("pending", None)

@@ -34,6 +34,7 @@ class StubAgent:
 @unittest.skipUnless(config.DB_PASSWORD and config.DB_NAME.endswith("_dev"), "需要开发库")
 class ChatTests(unittest.TestCase):
     def setUp(self):
+        self.enterContext(patch.object(config, "WARMUP", False))
         self.enterContext(patch.object(config, "CHAT_TOKENS", {"demo-a": "a", "demo-b": "b"}))
         self.agent = self.enterContext(patch("app.agent.streaming.build_agent", return_value=StubAgent()))
         self.client = self.enterContext(TestClient(app))

@@ -21,6 +21,7 @@ TASKS = json.loads((config.ROOT / "tests/fixtures/tasks.json").read_text(encodin
 class Workflows(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
+        cls.enterClassContext(patch.object(config, "WARMUP", False))
         cls.enterClassContext(patch.object(config, "CHAT_TOKENS", {"demo-a": "A", "demo-b": "B"}))
         cls.client = cls.enterClassContext(TestClient(app))
         cls.client.headers["Authorization"] = "Bearer A"

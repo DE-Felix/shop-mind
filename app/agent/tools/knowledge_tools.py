@@ -1,3 +1,4 @@
+import json
 from functools import lru_cache
 from typing import Literal
 
@@ -17,6 +18,31 @@ def catalog():
     except Exception:
         client.close()
         raise
+
+
+@lru_cache(maxsize=64)
+def _sections(snapshot, product_id, headings):
+    # 发布器按内容创建不可变集合，缓存不跨集合版本复用。
+    if product_id:
+        condition = 'knowledge_type == "product" and product_id == ' + json.dumps(product_id)
+    else:
+        condition = 'knowledge_type == "policy" and title like "%退货规则 · %"'
+    rows = catalog().client.query(collection_name=snapshot, filter="is_active == true and " + condition,
+                                  output_fields=["title", "source", "content"], limit=64,
+                                  consistency_level="Strong", timeout=5)
+    result = []
+    for heading in headings:
+        matches = [r for r in rows if r["title"].endswith(" · " + heading)]
+        if len(matches) != 1:
+            return ()
+        row = matches[0]
+        result.append(dict(title=row["title"], source=row["source"], text=row["content"]))
+    return tuple(result)
+
+
+def exact_sections(product_id, headings):
+    snapshot = catalog().client.describe_alias(CATALOG)["collection_name"]
+    return _sections(snapshot, product_id, headings)
 
 
 @tool

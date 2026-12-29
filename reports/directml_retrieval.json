@@ -1,0 +1,390 @@
+{
+  "summary": {
+    "collection": "shop_catalog_m3_2a46ff720204b6505086c7a8",
+    "device": "directml",
+    "n": 60,
+    "hits": 60,
+    "mrr10": 0.9917,
+    "median_ms": 116.39,
+    "p95_ms": 134.28,
+    "rerank_median_ms": 46.575
+  },
+  "rows": [
+    {
+      "ms": 149.17,
+      "query": "商家审核前想撤回售后单从哪里操作",
+      "rank": 1,
+      "rerank_ms": 69.9
+    },
+    {
+      "ms": 120.82,
+      "query": "听澜 Air S 普通播放带盒总时长是多少",
+      "rank": 1,
+      "rerank_ms": 42.85
+    },
+    {
+      "ms": 119.02,
+      "query": "打开 ANC 后 Air S 连充电仓共可用几小时",
+      "rank": 1,
+      "rerank_ms": 43.97
+    },
+    {
+      "ms": 125.35,
+      "query": "Air S 官方测试续航采用多大音量",
+      "rank": 1,
+      "rerank_ms": 43.46
+    },
+    {
+      "ms": 115.05,
+      "query": "给 S 款耳机补电要用什么线",
+      "rank": 1,
+      "rerank_ms": 41.91
+    },
+    {
+      "ms": 116.49,
+      "query": "Air S 总共提供哪几种听音模式",
+      "rank": 1,
+      "rerank_ms": 42.23
+    },
+    {
+      "ms": 118.36,
+      "query": "我戴 Air S 坐车怕错过报站应该选哪个档",
+      "rank": 1,
+      "rerank_ms": 41.84
+    },
+    {
+      "ms": 113.44,
+      "query": "听澜 S 通勤隔绝噪声建议用哪档",
+      "rank": 1,
+      "rerank_ms": 42.98
+    },
+    {
+      "ms": 112.35,
+      "query": "S 款触控区要按几秒才会换模式",
+      "rank": 1,
+      "rerank_ms": 42.83
+    },
+    {
+      "ms": 109.7,
+      "query": "Air S 第一次配对要按哪个按钮",
+      "rank": 1,
+      "rerank_ms": 42.99
+    },
+    {
+      "ms": 109.2,
+      "query": "听澜 Air S 添加新设备之前需要做什么",
+      "rank": 1,
+      "rerank_ms": 43.12
+    },
+    {
+      "ms": 119.01,
+      "query": "初次连接 S 款时搜索哪个蓝牙名称",
+      "rank": 1,
+      "rerank_ms": 42.96
+    },
+    {
+      "ms": 114.44,
+      "query": "Air S 配对键应该持续按多长时间",
+      "rank": 1,
+      "rerank_ms": 42.38
+    },
+    {
+      "ms": 112.55,
+      "query": "Air S 出厂戴的是多大的耳塞",
+      "rank": 1,
+      "rerank_ms": 42.9
+    },
+    {
+      "ms": 121.37,
+      "query": "S 款包装里备了几种耳塞规格",
+      "rank": 1,
+      "rerank_ms": 46.9
+    },
+    {
+      "ms": 114.83,
+      "query": "买听澜 Air S 会附送充电线吗",
+      "rank": 1,
+      "rerank_ms": 48.33
+    },
+    {
+      "ms": 115.97,
+      "query": "Air S 到手开箱都有哪些东西",
+      "rank": 1,
+      "rerank_ms": 47.3
+    },
+    {
+      "ms": 116.95,
+      "query": "Air Lite 不带充电仓能连续听几个小时",
+      "rank": 1,
+      "rerank_ms": 47.38
+    },
+    {
+      "ms": 110.17,
+      "query": "Lite 的充电盒是什么插口",
+      "rank": 1,
+      "rerank_ms": 46.53
+    },
+    {
+      "ms": 113.87,
+      "query": "听澜 Lite 做电量测试时音量开到了多少",
+      "rank": 1,
+      "rerank_ms": 47.57
+    },
+    {
+      "ms": 124.84,
+      "query": "Air Lite 通话降噪改善谁听到的声音",
+      "rank": 1,
+      "rerank_ms": 47.11
+    },
+    {
+      "ms": 127.68,
+      "query": "Lite 有让外界声音传进来的模式吗",
+      "rank": 1,
+      "rerank_ms": 47.77
+    },
+    {
+      "ms": 120.23,
+      "query": "听澜 Lite 在电话中能否削减背景噪音",
+      "rank": 1,
+      "rerank_ms": 47.02
+    },
+    {
+      "ms": 115.77,
+      "query": "Lite 从手机换到电脑前需要做什么",
+      "rank": 1,
+      "rerank_ms": 46.58
+    },
+    {
+      "ms": 116.36,
+      "query": "电脑版蓝牙搜索 Lite 时列表里的名字是什么",
+      "rank": 1,
+      "rerank_ms": 46.65
+    },
+    {
+      "ms": 105.67,
+      "query": "Air Lite 一次允许几台设备在线",
+      "rank": 1,
+      "rerank_ms": 47.85
+    },
+    {
+      "ms": 113.57,
+      "query": "Lite 耳塞可以拆下来换吗",
+      "rank": 1,
+      "rerank_ms": 47.69
+    },
+    {
+      "ms": 118.45,
+      "query": "Air Lite 是半入耳还是全入耳",
+      "rank": 1,
+      "rerank_ms": 46.57
+    },
+    {
+      "ms": 115.42,
+      "query": "听澜 Lite 包装里有充电盒和线吗",
+      "rank": 1,
+      "rerank_ms": 46.67
+    },
+    {
+      "ms": 120.21,
+      "query": "签收当天算退货期第一天吗",
+      "rank": 1,
+      "rerank_ms": 47.65
+    },
+    {
+      "ms": 114.84,
+      "query": "申请截止按哪一个时区判断",
+      "rank": 1,
+      "rerank_ms": 46.56
+    },
+    {
+      "ms": 112.1,
+      "query": "无理由申请最后一天几点关门",
+      "rank": 1,
+      "rerank_ms": 46.87
+    },
+    {
+      "ms": 119.87,
+      "query": "店家以什么记录判定退货起始日",
+      "rank": 1,
+      "rerank_ms": 47.01
+    },
+    {
+      "ms": 120.06,
+      "query": "无理由寄回时对耳机外观有何要求",
+      "rank": 1,
+      "rerank_ms": 48.62
+    },
+    {
+      "ms": 115.21,
+      "query": "怀疑质量问题可以走自动退货吗",
+      "rank": 1,
+      "rerank_ms": 47.81
+    },
+    {
+      "ms": 113.4,
+      "query": "退回商品需要把哪些东西一起交回",
+      "rank": 1,
+      "rerank_ms": 46.33
+    },
+    {
+      "ms": 115.54,
+      "query": "退货单提交后什么时候还可以撤销",
+      "rank": 1,
+      "rerank_ms": 46.63
+    },
+    {
+      "ms": 115.41,
+      "query": "同一商品的售后正在处理中还要重新申请吗",
+      "rank": 1,
+      "rerank_ms": 46.39
+    },
+    {
+      "ms": 108.0,
+      "query": "申请退货在哪里选具体商品",
+      "rank": 2,
+      "rerank_ms": 48.34
+    },
+    {
+      "ms": 113.9,
+      "query": "退货原因填完后还需要执行哪一步",
+      "rank": 1,
+      "rerank_ms": 47.08
+    },
+    {
+      "ms": 116.42,
+      "query": "退货仓库验收后店铺什么时候发起退款",
+      "rank": 1,
+      "rerank_ms": 47.6
+    },
+    {
+      "ms": 128.78,
+      "query": "我退的钱会到哪个账户",
+      "rank": 1,
+      "rerank_ms": 47.88
+    },
+    {
+      "ms": 145.02,
+      "query": "最终退款到账时间受什么影响",
+      "rank": 1,
+      "rerank_ms": 47.99
+    },
+    {
+      "ms": 134.28,
+      "query": "同一订单分开寄的包裹要查几个运单",
+      "rank": 1,
+      "rerank_ms": 46.96
+    },
+    {
+      "ms": 131.04,
+      "query": "我的订单里点哪个入口能跟踪快递",
+      "rank": 1,
+      "rerank_ms": 48.72
+    },
+    {
+      "ms": 131.07,
+      "query": "订单列表一片空白时该检查哪些条件",
+      "rank": 1,
+      "rerank_ms": 48.2
+    },
+    {
+      "ms": 138.49,
+      "query": "查不到之前买的东西需要核对哪个账号",
+      "rank": 1,
+      "rerank_ms": 47.13
+    },
+    {
+      "ms": 124.17,
+      "query": "订单筛选条件没问题但仍没记录找谁帮忙",
+      "rank": 1,
+      "rerank_ms": 46.5
+    },
+    {
+      "ms": 120.55,
+      "query": "蓝牙显示已连上却静音要先查哪个输出",
+      "rank": 1,
+      "rerank_ms": 45.63
+    },
+    {
+      "ms": 116.22,
+      "query": "耳机连好了没声音要调哪种音量",
+      "rank": 1,
+      "rerank_ms": 45.65
+    },
+    {
+      "ms": 121.45,
+      "query": "媒体音量正常耳机仍然无声还可以试什么",
+      "rank": 1,
+      "rerank_ms": 44.68
+    },
+    {
+      "ms": 130.21,
+      "query": "发货前想改收件地址在哪里操作",
+      "rank": 1,
+      "rerank_ms": 47.91
+    },
+    {
+      "ms": 118.74,
+      "query": "快递已经发出后想拦截该联系谁",
+      "rank": 1,
+      "rerank_ms": 43.62
+    },
+    {
+      "ms": 117.57,
+      "query": "待发货状态能看到改地址的入口吗",
+      "rank": 1,
+      "rerank_ms": 44.21
+    },
+    {
+      "ms": 114.78,
+      "query": "订单处于什么状态才可以申请电子票据",
+      "rank": 1,
+      "rerank_ms": 44.62
+    },
+    {
+      "ms": 113.57,
+      "query": "开票前要核对哪两项信息",
+      "rank": 1,
+      "rerank_ms": 45.33
+    },
+    {
+      "ms": 108.37,
+      "query": "电子发票申请入口在什么位置",
+      "rank": 1,
+      "rerank_ms": 43.64
+    },
+    {
+      "ms": 109.05,
+      "query": "我想跟踪售后处理结果应该进入哪个菜单",
+      "rank": 1,
+      "rerank_ms": 44.29
+    },
+    {
+      "ms": 114.85,
+      "query": "退款及售后里按什么查某一笔申请",
+      "rank": 1,
+      "rerank_ms": 45.31
+    },
+    {
+      "ms": 120.69,
+      "query": "查看耳机退货处理进度要先打开哪一页",
+      "rank": 1,
+      "rerank_ms": 45.49
+    }
+  ],
+  "historical_cpu": {
+    "n": 60,
+    "short": 0,
+    "hits": 60,
+    "mrr10": 0.9917,
+    "p95_ms": 1612.3,
+    "median_ms": 1249.8000000000002
+  },
+  "setup": {
+    "device": "RTX 4050 Laptop GPU 6GB",
+    "embedding": "BGE-M3 CPU",
+    "reranker": "BGE-Reranker-v2-M3 FP16 DirectML",
+    "batch": 10,
+    "threads": 5,
+    "notes": "60 道有来源的 heldout 题，预热后每题一次。只过滤 is_active，Top 10 重排序，hits 为前五命中。历史 CPU 数据来自 reports/retrieval.json，非同轮测试。"
+  }
+}

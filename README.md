@@ -19,6 +19,21 @@ Set-Location frontend
 npm.cmd run dev
 ```
 
+### 启动预热和显卡重排序
+
+FastAPI 启动后默认在后台并行预热 Ollama、BGE-M3 和重排序模型。访问 [预热状态](http://127.0.0.1:8010/health/models) 查看最近一次预热结果和当前精排设备。三项都为 `ready` 后再测首字和检索耗时。预热期间可以使用订单、物流等直接查询，需要模型的请求仍可能等待。建议本机只启一个后端进程，多个 worker 会分别占用显存。
+
+- `SHOP_WARMUP=0` 关闭预热和续期。普通聊天与预热共用 `SHOP_KEEP_ALIVE=30m`。本机设置 `SHOP_CHAT_REFRESH_SECONDS=1200`，后端运行期间每 20 分钟向本机 Ollama 发送固定问候、最多生成 1 个 token。设置为 0 可关闭续期，空闲超过驻留时间后可能再次冷启动。后端退出后不再续期。
+- `BGE_DEVICE=cpu` 控制向量模型。精排单独使用 `BGE_RERANKER_DEVICE=directml` 或 `cpu`。Windows 显卡编号由 `BGE_DML_DEVICE_ID` 指定。本机测试 RTX 4050 为 1，其他电脑需核对设备编号。显卡不可用、模型文件过期或输出异常时，本进程会切回 CPU，修复后重启后端即可重试。
+- `/health/models` 中的 `warmup` 只记录预热结果，`reranker_device` 表示实际使用的引擎。检查接口本身不会加载模型。
+
+Windows x64 的 DirectML 可选安装步骤如下。先安装下文的基础依赖并准备本地 BGE-Reranker-v2-M3，再在激活的项目环境里运行。导出只需一次，生成的半精度文件在 `models/shopmind-dml`，不会修改原始权重。更换原始权重或分词器后，停止后端并重新导出。
+
+```powershell
+python -m pip install -r requirements-directml.txt
+python -m app.rag.export_dml
+```
+
 ### 新环境从头复现
 
 1. Windows 上使用 Python 3.12、Node.js 24、MySQL 8 和 Ollama。准备独立的 UTF-8 开发库 shopmind_dev，在该库内授予应用账号建表、查询和写入权限。复制 .env.example 为 .env，填写实际数据库连接、Milvus 地址和三个不同的随机长令牌。可用 `python -c "import secrets; print(secrets.token_urlsafe(32))"` 分别生成。已有 .env 时保留原配置。
@@ -44,6 +59,10 @@ Pop-Location
 - POST /conversations/{conversation_id}/actions 接收 `{"action_id":"预览中实际返回的UUID","confirm":true}`。使用 false 取消未提交的预览。提交前新问题、换单和超时会使旧卡失效。确认后回放同一编号可取回回执。已提交申请的撤销、客服处理台和真实退款不在当前演示范围内。
 - Vue 仅允许本机 5173 两个来源，使用 Authorization 请求头。服务端以认证用户和会话读取确认内容，用户消息和模型工具均不能替代按钮提交。业务记录在 support_cases，历史在 messages 和 chat_turns。演示令牌不适合公开部署。
 
+### 超时和停止生成
+
+普通请求限时 30 秒。聊天请求从发出到收到流式结束事件限时 240 秒，后端生成阶段限时 210 秒。生成时点击输入框右侧的方块可停止本轮请求。页面会移除未完成的回答，输入框为空时恢复原问题，已有新草稿时保留草稿。若断流或超时，点击聊天提示中的“重试”可沿用原请求编号。售后提交结果不明时，重试会先读取历史记录。
+
 ### 回归和对照实验
 
 在项目根目录已激活的虚拟环境中执行。先运行前三条，模型评测建议单独执行。live 需要已启动的后端，将在 demo-a 下创建会话但不会提交售后单。
@@ -51,6 +70,7 @@ Pop-Location
 ```powershell
 python -m unittest discover -s tests/unit
 python -m unittest discover -s tests/integration
+node --test frontend/tests/client.test.js
 python -m app.evaluation.agent_eval
 python -m app.evaluation.rag_eval --compare
 python -m app.evaluation.audit
@@ -88,7 +108,24 @@ $env:OMP_NUM_THREADS = "6"
 
 客户端可为每轮生成 UUID。网络重试沿用同一编号和正文，已完成的请求会回放，连续文本增量合并。编号复用到不同正文返回 409。并发写同一会话时，过期回答返回 conflict。未认证返回 401，会话不存在或属于其他账号均返回 404。
 
-MySQL 在同一事务中保存问答、事件与结构化状态。模型读取最近 10 条消息，每条最多 400 字符。候选商品按卡片顺序去重，多单时先选择。当前仅支持只读业务，退出选择不会取消订单。
+MySQL 在同一事务中保存问答、事件、会话状态和用户明确指定的偏好变更。模型按当前话题读取最近三轮，每条最多 400 字符。更早的同话题信息通过结构化状态和摘要补充。商品和订单之间切换会清除旧话题的选择状态。退出选择不会撤销已经提交的申请。
+
+### 聊天中的偏好与摘要
+
+| 输入示例 | 效果 |
+|---|---|
+| 记住我的预算是300元，喜欢白色，平时地铁通勤 | 在当前账号下保存指定偏好，后续会话的商品推荐会参考 |
+| 查看我的偏好 | 显示当前账号保存的偏好 |
+| 更新我的偏好，预算500元 | 只更新本次指定的字段 |
+| 按我的偏好推荐耳机 | 查有货款，按预算筛选，颜色和部分功能用于排序 |
+| 清除我的偏好 | 删除长期偏好，不删除聊天历史和会话摘要 |
+| 会话摘要 | 汇总本会话问过的商品、订单、政策和售后操作，不读取其他会话 |
+
+偏好是可选的。仅识别正整数预算、黑色或白色、通勤等常见场景及主动降噪、通话降噪、长续航等功能。订单号、地址、电话和原始聊天文本不会存入偏好表。聊天原文仍按历史记录保存。本轮明确预算优先于已保存预算，单次询价不会修改长期偏好。服务启动时通过现有建表流程创建 user_preferences。
+
+### 常见查询的响应路径
+
+明确预算的推荐、指定型号的库存价格、订单和物流查询可直接读取业务库。明确型号的常见参数与退货期限、商品状态从 Milvus 已发布的唯一匹配章节读取，附来源。章节缓存以集合快照、型号和标题为键，发布切换后读取新版本。未唯一匹配时继续检索。复杂请求保留 Agent 路径。退货咨询、否定、申请分开处理，确认提交仍须使用操作卡。
 
 ## 本机单轮客服
 
@@ -112,7 +149,7 @@ Start-Process -WindowStyle Hidden -FilePath 'D:\Mysql8.0 server\bin\mysqld.exe' 
 
 ## 本机运行与复测
 
-在 D 盘项目根目录打开 PowerShell。项目已安装独立 Python 3.12 环境，模型来自 ModelScope 的 BAAI/bge-m3 和 BAAI/bge-reranker-v2-m3，使用 CPU 推理。Milvus 运行在虚拟机中。
+在 D 盘项目根目录打开 PowerShell。项目已安装独立 Python 3.12 环境，模型来自 ModelScope 的 BAAI/bge-m3 和 BAAI/bge-reranker-v2-m3。本机使用 CPU 向量化和 DirectML 显卡重排序。Milvus 运行在虚拟机中。
 
 ```powershell
 $env:HF_HUB_OFFLINE = "1"

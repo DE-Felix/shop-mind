@@ -1,6 +1,6 @@
 <script setup>
 import { ref, nextTick, onMounted } from 'vue'
-import { AudioLines, Headphones, Truck, PackageOpen, ArrowUp, Plus, UserRound, X,
+import { AudioLines, Headphones, Truck, PackageOpen, ArrowUp, Plus, UserRound, X, Square,
   MessageCircle, History, LogOut, Menu, ArrowUpRight, BookOpen, Headset, RefreshCw } from 'lucide-vue-next'
 import {call, readEvents} from './api/client'
 import ReturnForm from './components/ReturnForm.vue'
@@ -8,6 +8,7 @@ import Earbuds from './Earbuds.vue'
 
 const token = ref(''), signed = ref(false), threads = ref([]), cid = ref('')
 const rows = ref([]), question = ref(''), error = ref(''), busy = ref(false), status = ref('')
+const generation = ref(null)
 const feed = ref(null), input = ref(null), menu = ref(false), login = ref(false)
 const choices = [
   [Headphones, '帮我选耳机', '500元以内推荐耳机'],
@@ -97,29 +98,38 @@ async function send(text, requestId = crypto.randomUUID()) {
   error.value = question.value = ''
   retry = null
   status.value = '正在处理'
+  const controller = new AbortController()
+  generation.value = controller
+  const {signal} = controller
   const before = rows.value.length
   rows.value.push({role:'user',content:message}, {role:'assistant',content:'',events:[]})
   const reply = rows.value.at(-1)
   scroll(true)
   try {
     if (!cid.value) {
-      cid.value = (await call('',{})).conversation_id
+      cid.value = (await call('',{}, {signal})).conversation_id
       sessionStorage.setItem('chat',cid.value)
     }
-    const res = await call('/'+cid.value+'/chat', {message, request_id:requestId}, true)
-    await readEvents(res, (type, data) => {
+    function onEvent(type, data) {
       if (type === 'delta') reply.content += data.text
       else if (type === 'status') status.value = actions[data.tool] || '正在查询'
-      else if (!['start','done','error'].includes(type)) reply.events.push([type,data])
+      else if (type === 'done') generation.value = null
+      else if (!['start','error'].includes(type)) reply.events.push([type,data])
       scroll()
-    })
+    }
+    await call('/'+cid.value+'/chat', {message, request_id:requestId}, {signal, onEvent})
     await refresh().catch(failure)
   } catch(e) {
     // 半条回复不能当成成功消息。重试沿用 UUID，服务端会回放已提交的结果。
     rows.value.splice(before)
+    if (signal.aborted) {
+      if (!question.value) question.value = message
+      input.value?.focus()
+      return
+    }
     failure(e)
     retry = () => send(message,requestId)
-  } finally { busy.value = false; status.value = '' }
+  } finally { generation.value = null; busy.value = false; status.value = '' }
 }
 async function apply(path, body) {
   if (busy.value) return
@@ -238,7 +248,9 @@ onMounted(()=>{ if (sessionStorage.getItem('token')) connect() })
         <div class="composer">
           <textarea ref="input" v-model="question" maxlength="1000" rows="2" aria-label="输入问题"
             placeholder="输入你的问题…" @keydown.enter="enter"></textarea>
-          <button aria-label="发送" class="primary" :disabled="busy || !question.trim()" @click="send(question)"><ArrowUp :size="21"/></button>
+          <button v-if="generation" aria-label="停止生成" title="停止生成" class="primary"
+            @click="generation.abort()"><Square :size="21" fill="currentColor"/></button>
+          <button v-else aria-label="发送" class="primary" :disabled="busy || !question.trim()" @click="send(question)"><ArrowUp :size="21"/></button>
         </div>
         <small>AI 生成的回答仅供参考，订单信息以实际查询为准</small>
       </footer>

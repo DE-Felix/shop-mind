@@ -26,6 +26,11 @@ users = Table(
     Column("user_id", String(40), primary_key=True),
     Column("nickname", String(64), nullable=False),
 )
+preferences = Table(
+    "user_preferences", metadata,
+    Column("user_id", ForeignKey("users.user_id"), primary_key=True),
+    Column("data", JSON, nullable=False),
+)
 products = Table(
     "products", metadata,
     Column("product_id", String(40), primary_key=True),
