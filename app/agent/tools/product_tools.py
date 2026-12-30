@@ -3,6 +3,7 @@ from langchain_core.tools import tool
 from app.services.product_service import product_rows
 
 
+# 三个工具共享查询服务。推荐只取有货商品，对比和库存查询包含缺货颜色，便于解释同款不同 SKU 的差异。
 def product_tools(engine):
     @tool
     def search_products(keyword: str = "", max_price_yuan: int | None = None) -> list:

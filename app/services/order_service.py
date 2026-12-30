@@ -5,6 +5,7 @@ from sqlalchemy import select
 from app.database.mysql import items, orders, products, skus
 
 
+# 先按用户、订单号及北京时间下单日构建查询，再限制最近 20 笔；日期使用左闭右开的 UTC 区间。
 def recent_orders(user_id, order_id=None, *, day=None):
     query = select(orders).where(orders.c.user_id == user_id)
     if order_id is not None:
@@ -17,6 +18,7 @@ def recent_orders(user_id, order_id=None, *, day=None):
     return query.order_by(orders.c.created_at.desc(), orders.c.order_id).limit(20)
 
 
+# 取得订单后批量读取明细，再按订单归组。总金额使用成交单价乘数量，以分累计。
 def order_rows(conn, user_id, order_id=None, *, day=None):
     query = recent_orders(user_id, order_id, day=day)
     result = {}

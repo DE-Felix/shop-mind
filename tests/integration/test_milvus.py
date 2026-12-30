@@ -10,6 +10,7 @@ from app.rag.retriever import Chunk, Retriever
 
 @unittest.skipUnless(os.getenv("MILVUS_URI"), "请先设置虚拟机 MILVUS_URI")
 class MilvusTests(unittest.TestCase):
+    # 临时集合使用固定编码器和精排器，验证真实 Milvus 的建表、混合检索与过滤，避免结果受本机模型速度影响。
     def test_search(self):
         client = connect()
         self.addCleanup(client.close)

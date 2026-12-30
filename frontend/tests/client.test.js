@@ -16,10 +16,12 @@ async function serve(t, respond) {
   })
   globalThis.sessionStorage = {getItem: () => 'demo'}
   const fetch = globalThis.fetch
+  // 将客户端原本访问的地址改到本次测试分配的端口，保留请求路径与取消信号，从而经过真实的响应流。
   t.mock.method(globalThis, 'fetch', (url, options) =>
     fetch('http://127.0.0.1:' + server.address().port + new URL(url).pathname, options))
 }
 
+// 这个片段是一条完整的文本增量事件。各用例通过延迟、断开或补发 done 模拟不同的流结束方式。
 const partial = 'event: delta\ndata: {"text":"正在生成"}\n\n'
 
 test('普通请求收到部分 JSON 后仍会超时', {timeout: 2000}, async t => {

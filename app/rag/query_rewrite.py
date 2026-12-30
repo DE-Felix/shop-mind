@@ -3,6 +3,7 @@
 import re
 
 
+# 显式型号优先。出现“第二款”“它”等指代时取会话已选型号，同时提到多个型号则返回 None。
 def product_for(question, state):
     models = re.findall(r"air[ -]?(lite|s)\b", question, re.I | re.ASCII)
     if models:
@@ -12,6 +13,7 @@ def product_for(question, state):
     return None
 
 
+# 补检沿用已选型号，并去掉只能靠聊天历史理解的指代词，让第二次检索获得可独立使用的查询文本。
 def rewrite(query, product_id):
     model = (product_id or "").replace("-", " ")
     text = re.sub(r"第[一二三四五六七八九十\d]+款|这款|它|该款", "", query)
@@ -26,6 +28,7 @@ def needs_evidence(question, product_id):
                 or re.search("支持|多少|多长|多重|多大|哪种|能否|可以|吗[？?]?$", question))
 
 
+# 检查首条命中的分数和词项覆盖率。商品问答还要区分仅匹配型号与确实包含所问属性的情况。
 def supported(query, hits):
     if not hits or hits[0].get("score", 1) < 0.30:
         return False

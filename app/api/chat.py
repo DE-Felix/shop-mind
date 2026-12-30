@@ -78,6 +78,7 @@ def sse(event, data):
 
 async def stream(engine, user, cid, rid, ctx, question):
     yield sse("start", {"request_id": rid, "replay": ctx.replay is not None})
+    # 上次回答已提交时，按原顺序重发保存的事件。即使浏览器没收到上次的结束帧，这次也无需再次生成或调用工具。
     if ctx.replay is not None:
         for event, data in ctx.replay:
             yield sse(event, data)
@@ -89,6 +90,7 @@ async def stream(engine, user, cid, rid, ctx, question):
                 async for event, data in generate(engine, user, ctx, question):
                     if event == "delta":
                         text.append(data["text"])
+                    # 浏览器逐片收到原始文本；数据库合并相邻文本片段，同时保留卡片与正文的先后顺序。
                     if event == "delta" and events and events[-1][0] == "delta":
                         events[-1][1]["text"] += data["text"]
                     else:
@@ -132,6 +134,7 @@ def chat(request: Request, conversation_id: UUID, body: ChatRequest, user: str =
                              headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
 
 
+# 预览按订单商品整行处理，两个确认项要求真正的布尔值。用户身份和可退数量由服务端取得。
 class ReturnForm(BaseModel):
     model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
     order_id: str = Field(min_length=1, max_length=40)
@@ -141,6 +144,7 @@ class ReturnForm(BaseModel):
     complete: StrictBool
 
 
+# 客户端只提交卡片编号和确认或取消的决定；执行时使用当前会话中保存的摘要。
 class Decision(BaseModel):
     model_config = ConfigDict(extra="forbid")
     action_id: UUID
@@ -155,6 +159,7 @@ def prepare_return(request: Request, conversation_id: UUID, body: ReturnForm, us
     question = f"申请退货 {body.order_id} / {body.sku_id}，原因：{body.reason}"
     try:
         ctx = memory.load_context(engine, user, cid, rid, question)
+        # 只接受当前会话上一轮列出的订单和 SKU；选择范围先按会话校验，随后再按当前订单状态复核资格。
         choices = ctx.state.pop("return_choices", [])
         if not any(o["order_id"] == body.order_id and o["sku_id"] == body.sku_id for o in choices):
             raise Ineligible("请重新选择可退的本人订单商品。")

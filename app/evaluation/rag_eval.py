@@ -10,6 +10,7 @@ from app.rag.ingest import build_chunks
 from app.rag.retriever import Retriever
 
 
+# 有来源标注的题同时校验源章节、商品 ID 和预期正文片段。澄清题保留检索明细，排名指标只使用有标注的题。
 def evaluate(reader, cases, active_ids):
     rows = []
     for case in cases:

@@ -9,6 +9,7 @@ BATCH = 10
 MAX_LENGTH = 512
 
 
+# 记录来源权重、模型配置和分词器的修改时间；与导出时的清单不同就需要重新生成加速文件。
 def signature():
     folder = Path(config.RERANKER_MODEL)
     files = ("model.safetensors", "config.json", "tokenizer.json")
@@ -39,6 +40,7 @@ class DirectML:
         self.tokenizer.enable_truncation(max_length=MAX_LENGTH)
         self.pad = self.tokenizer.token_to_id("<pad>")
 
+    # 先把问题和每段候选正文共同分词，再按最长序列选定长度档位。最终分数与输入文本保持相同顺序。
     def __call__(self, query, texts):
         import numpy as np
 
@@ -47,6 +49,7 @@ class DirectML:
             pairs = [(query, text) for text in texts[start:start + BATCH]]
             tokens = self.tokenizer.encode_batch(pairs)
             longest = max(len(row.ids) for row in tokens)
+            # 把输入长度向上归到 128、256、512 三档，同一档可以复用计算形状。分词器已把超长输入截到 512。
             length = next(n for n in (128, 256, MAX_LENGTH) if longest <= n)
             ids = np.full((BATCH, length), self.pad, dtype=np.int64)
             mask = np.zeros_like(ids)

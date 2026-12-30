@@ -66,6 +66,7 @@ class Workflows(unittest.TestCase):
         return self.client.post((url or self.url)+"/actions",
                                 json=dict(action_id=card["action_id"], confirm=confirm, **extras))
 
+    # 用 fixtures/tasks.json 的场景编号驱动业务操作。并发确认、重复请求及越权访问分别走真实接口。
     def check_task(self, n):
         if n == 17:
             self.ask("第三款呢")
@@ -137,6 +138,7 @@ class Workflows(unittest.TestCase):
         else:
             self.fail("没有对应的验收步骤")
 
+    # 除检查响应外，再按本用例创建的会话读取业务表，核对实际建单数、归属及提交内容。
     def run_case(self, task):
         self.check_task(task["scenario"])
         with self.engine.connect() as db:

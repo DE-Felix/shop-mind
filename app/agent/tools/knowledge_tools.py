@@ -33,6 +33,7 @@ def _sections(snapshot, product_id, headings):
     result = []
     for heading in headings:
         matches = [r for r in rows if r["title"].endswith(" · " + heading)]
+        # 直接引用要求每个标题都能唯一定位到一段正文；缺段或分成多块时交回常规检索。
         if len(matches) != 1:
             return ()
         row = matches[0]
@@ -40,6 +41,7 @@ def _sections(snapshot, product_id, headings):
     return tuple(result)
 
 
+# 先解析当前别名指向的实体集合，再按快照取缓存；发布切换后相同型号和标题也会读到新内容。
 def exact_sections(product_id, headings):
     snapshot = catalog().client.describe_alias(CATALOG)["collection_name"]
     return _sections(snapshot, product_id, headings)

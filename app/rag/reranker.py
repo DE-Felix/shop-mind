@@ -13,6 +13,7 @@ class Ranker:
         self.device = None
         self.predict = None
 
+    # 两个后端都接收一个查询和候选正文列表，并返回同序分数；调用方因此可以用同一套排序与证据判断。
     def _load(self, device):
         if device == "directml":
             from app.rag.directml import DirectML
@@ -44,6 +45,7 @@ class Ranker:
                     if device == "cpu":
                         raise
                     logger.warning("精排 %s 不可用 (%s)，改用 CPU", device, type(exc).__name__)
+                    # 在循环内用 CPU 重算当前批次，后续请求沿用同一个 CPU 实例。
                     self.predict = None
                     self.device = "cpu"
 

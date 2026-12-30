@@ -10,6 +10,7 @@ from app.rag.retriever import Retriever
 
 @unittest.skipUnless(os.getenv("MILVUS_URI"), "需要 MILVUS_URI")
 class CatalogTest(unittest.TestCase):
+    # 在随机命名的测试别名上连续发布，检查相同快照复用、失败重试，以及新版生效后旧内容退出查询结果。
     def test_publish_and_replace(self):
         client = connect()
         self.addCleanup(client.close)

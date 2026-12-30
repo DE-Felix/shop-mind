@@ -13,6 +13,7 @@
       <pattern id="holes" width="3" height="3" patternUnits="userSpaceOnUse">
         <rect width="3" height="3" fill="#13232e"/><circle r=".7" cx="1" cy="1" fill="#506374"/>
       </pattern>
+      <!-- 这里定义一只耳机的局部坐标和材质，后面的 use 通过不同变换绘制两只耳机。 -->
       <g id="bud">
         <path d="M-19-11 Q-20-35 8-31Q37-29 35 0L31 95 Q31 113 13 113Q-5 113-5 96L-6 24Z" fill="url(#shell)"/>
         <path d="M-4 98 Q12 105 31 98" stroke="#6c8590" stroke-width="2"/>

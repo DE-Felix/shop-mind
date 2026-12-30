@@ -5,6 +5,7 @@ from sqlalchemy import select
 from app.database.mysql import logistics, orders
 
 
+# 用订单左连接包裹，按最近更新时间排序。本人订单未发货时仍能返回订单状态和空包裹列表。
 def shipment_rows(conn, user_id, order_id):
     query = (
         select(orders.c.status, logistics.c.tracking_no, logistics.c.progress, logistics.c.updated_at)

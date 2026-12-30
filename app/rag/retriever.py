@@ -11,6 +11,7 @@ from app.rag.reranker import rerank
 
 
 class Retriever:
+    # 检索器绑定集合及编码、打分函数。集成测试可注入固定向量和分数，单独验证 Milvus 读写。
     def __init__(self, client, collection=COLLECTION, *, encoder=encode, scorer=rerank):
         self.client = client
         self.collection = collection
@@ -18,6 +19,7 @@ class Retriever:
         self.scorer = scorer
         ensure_collection(client, collection)
 
+    # 把标题和正文组成同一份检索文本，分批计算稠密向量。主键来自分块步骤，重复导入同一块会更新该记录。
     def upsert(self, chunks: list[Chunk]):
         if not chunks:
             return
@@ -38,6 +40,7 @@ class Retriever:
                 row["dense_vector"] = vector
             self.client.upsert(collection_name=self.collection, data=batch)
 
+    # 先编码查询并混合召回，再按重排序分数截取 top_k。传入 trace 时还会记录各阶段耗时及候选主键。
     def search(self, query: str, *, top_k=5, product_id=None, knowledge_type=None,
                trace=None) -> list[Hit]:
         start = perf_counter()
@@ -60,6 +63,7 @@ class Retriever:
         if not rows:
             return []
         texts = [f"{row['title']}\n{row['content']}".strip() for row in rows]
+        # 精排只给召回的候选打分，下一步按返回位置对应到原始行；数量不一致时严格配对会报错，防止分数与来源错位。
         scores = self.scorer(query, texts)
         hits = []
         for row, score in zip(rows, scores, strict=True):

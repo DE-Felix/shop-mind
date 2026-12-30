@@ -29,6 +29,7 @@ def required(value, label):
     return value.strip()
 
 
+# Markdown 顶部的 JSON 头提供版本等元数据，一级标题是文档名，二级标题划定可引用的章节。
 def parse_markdown(text):
     header = re.fullmatch(r"---\n(.+?)\n---\n+# ([^\n]+)\n(.*)", text, re.S)
     if not header:
@@ -47,6 +48,7 @@ def parse_markdown(text):
     return json.loads(metadata), title, pairs
 
 
+# 根据资料类型统一转换成 Document。source 使用相对于资料根目录的路径，因此同一个引用可用于不同电脑。
 def read_document(path, root, kind):
     text = path.read_text(encoding="utf-8-sig").strip()
     if path.suffix.lower() == ".md":
@@ -78,6 +80,7 @@ def read_document(path, root, kind):
                     path.relative_to(root).as_posix(), kind, product, meta["active"], sections)
 
 
+# 按资料类型和文档 ID 选最高版本，再看其 active 标记；撤下新版时旧政策不会重新进入索引。
 def load_documents(root=DATA):
     """校验全部版本。对同一文档，仅发布最高版本，停用新版时禁止回退。"""
     root = Path(root)

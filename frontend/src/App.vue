@@ -17,11 +17,13 @@ const choices = [
 ]
 const actions = {search_knowledge:'查阅商品资料',search_products:'查询在售商品',get_orders:'核对订单',
   compare_products:'对比商品',check_inventory:'查询库存',get_logistics:'查询包裹'}
+// retry 保存当前错误对应的恢复操作；queued 暂存登录前提交的问题，验证成功后才发送。
 let retry = null, queued = ''
 
 async function refresh() { threads.value = await call('') }
 async function scroll(force = false) {
   const el = feed.value
+  // 只在用户靠近底部时跟随流式回复，避免新片段打断向上翻阅。切换会话时可强制定位到底部。
   if (!el || (!force && el.scrollHeight-el.scrollTop-el.clientHeight > 130)) return
   await nextTick()
   el.scrollTop = el.scrollHeight
@@ -75,6 +77,7 @@ async function connect() {
     signed.value = true
     login.value = false
     token.value = ''
+    // 先确认旧会话仍在当前账号的列表中，再用标签页保存的 ID 读取历史。
     const saved = sessionStorage.getItem('chat')
     if (saved && threads.value.some(t=>t.id===saved)) await restore(saved)
   } catch(e) {
@@ -101,6 +104,7 @@ async function send(text, requestId = crypto.randomUUID()) {
   const controller = new AbortController()
   generation.value = controller
   const {signal} = controller
+  // 先显示本轮问答占位。记下起点，断流时可只撤下这一轮，保留之前的消息。
   const before = rows.value.length
   rows.value.push({role:'user',content:message}, {role:'assistant',content:'',events:[]})
   const reply = rows.value.at(-1)
@@ -110,6 +114,7 @@ async function send(text, requestId = crypto.randomUUID()) {
       cid.value = (await call('',{}, {signal})).conversation_id
       sessionStorage.setItem('chat',cid.value)
     }
+    // 文本增量拼入当前气泡，工具状态只在生成期间展示，引用和操作卡则随消息保存到 events。
     function onEvent(type, data) {
       if (type === 'delta') reply.content += data.text
       else if (type === 'status') status.value = actions[data.tool] || '正在查询'
@@ -123,6 +128,7 @@ async function send(text, requestId = crypto.randomUUID()) {
     // 半条回复不能当成成功消息。重试沿用 UUID，服务端会回放已提交的结果。
     rows.value.splice(before)
     if (signal.aborted) {
+      // 用户可能已在等待时输入下一条消息，仅在输入框为空时恢复原问题。
       if (!question.value) question.value = message
       input.value?.focus()
       return
@@ -147,6 +153,7 @@ async function apply(path, body) {
 }
 function decide(action_id,confirm) { return apply('/actions',{action_id,confirm}) }
 function dismiss() { login.value=false; error.value=queued=token.value='' }
+// 中文输入法用回车确认候选词，Shift+Enter 用于换行；这两种情况交回输入框处理。
 function enter(e) {
   if (!e.isComposing && !e.shiftKey) {e.preventDefault(); send(question.value)}
 }

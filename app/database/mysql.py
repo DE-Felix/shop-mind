@@ -8,6 +8,7 @@ from sqlalchemy import (
 from app import config
 
 
+# 统一构造连接 URL 并设置数据库会话时区。服务层按 UTC 读写，涉及北京时间的业务在查询边界换算。
 def create_db():
     if not config.DB_PASSWORD:
         raise RuntimeError("请在项目 .env 设置 SHOP_DB_PASSWORD")
@@ -90,6 +91,7 @@ messages = Table(
     Column("content", Text, nullable=False),
     Column("created_at", DateTime, nullable=False, server_default=func.current_timestamp()),
 )
+# 一轮记录同时关联问题与答案。会话 ID 和请求号构成主键，断线重试可以找到这一轮保存的事件。
 turns = Table(
     "chat_turns", metadata,
     Column("conversation_id", ForeignKey("conversations.conversation_id"), primary_key=True),

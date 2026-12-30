@@ -19,6 +19,7 @@ def connect():
         raise ConnectionError("Milvus 连接失败，请检查虚拟机、服务地址和认证配置") from exc
 
 
+# search_text 保存标题和正文，由服务端分词产生稀疏向量；dense_vector 则由客户端 BGE 编码后写入。
 def build_schema():
     schema = MilvusClient.create_schema(auto_id=False, enable_dynamic_field=False)
     for name, size in FIELDS.items():
@@ -37,6 +38,7 @@ def build_schema():
     return schema
 
 
+# 新集合同时建立稠密与稀疏索引。已有集合进入加载流程，供后续检索或写入复用。
 def ensure_collection(client, name=COLLECTION):
     if not client.has_collection(collection_name=name):
         indexes = client.prepare_index_params()

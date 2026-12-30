@@ -7,6 +7,7 @@ from app.memory.short_term import Context
 
 
 class ChatStream(unittest.IsolatedAsyncioTestCase):
+    # 生成器先返回部分内容再等待，利用 finally 记录是否关闭，以便分别检查超时和客户端取消。
     async def asyncSetUp(self):
         self.closed = asyncio.Event()
 

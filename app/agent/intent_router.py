@@ -9,6 +9,7 @@ from app.services.return_service import return_options
 from app.services.ticket_service import preview
 
 
+# 将待核对的工单摘要写入本轮会话状态，并生成与之对应的确认卡；提交仍需携带卡上的 action_id。
 def handoff(state, question, steps):
     card = preview("ticket", {"summary": question[:400], "steps": steps})
     state["confirmation"] = card
@@ -16,6 +17,7 @@ def handoff(state, question, steps):
             ("delta", {"text": "如需人工跟进，请核对下方工单内容后确认提交。"})]
 
 
+# 返回事件列表表示本轮已处理，返回 None 才继续知识检索或 Agent。即使后续切换路径，旧确认卡也会从本轮状态中移除。
 def route(engine, user, context, question):
     state = context.state
     # 任意新问题都会使旧确认失效，防止换单、换话题后仍可执行历史按钮。
@@ -40,6 +42,7 @@ def route(engine, user, context, question):
         state.pop("pending", None)
         if not re.search("物流|快递|发货", q):
             return reply("已退出当前选择或预览，不会提交新申请。已提交的申请不受影响。")
+        # 例如“不退了，查物流”同时包含取消和新问题。清除选择后取最后一个分句继续识别，保留用户要查物流的意图。
         q = re.split(r"[,，。]", q)[-1]
     if re.search(r"^(?:请|帮我|我要|我想)?(?:转|联系|找)?人工", question):
         switch_topic(state, "support")
@@ -49,6 +52,7 @@ def route(engine, user, context, question):
         last = next((m["content"] for m in reversed(context.history) if m["role"] == "user"), "")
         return handoff(state, question if len(question) > 6 else last or question, ["顾客主动要求人工协助"])
     number = ORDER_NUMBER.search(q)
+    # 展示过可退商品后，单独回复订单号表示继续办理；带“物流”等意图的完整问句重新路由。
     choosing = choices and re.fullmatch(r"(?:我选|选择|订单)?\s*[A-Za-z]\d{4,}", q)
     topic = "return" if choosing else topic_for(q)
     if not topic and state.get("pending") and re.search("第.+个", q):
@@ -67,6 +71,7 @@ def route(engine, user, context, question):
     with engine.connect() as conn:
         options = return_options(conn, user, order_id)
     result = [("return_options", options or [])]
+    # 无匹配订单时请用户核对订单号；已找到订单但没有明细时，给出人工核查入口。两种结果在界面上需要不同提示。
     if options is None:
         return result + [("delta", {"text": "当前账号未找到对应订单，请核对订单号。"})]
     if not options:

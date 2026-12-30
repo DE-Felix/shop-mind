@@ -11,6 +11,7 @@ from app.rag.chunker import chunk_document
 from app.rag.document_loader import DATA, load_documents
 
 
+# 加载各类型资料的生效版本并排序。发布前检查空集合和重复主键，保证相同输入生成稳定的快照。
 def build_chunks(root=DATA):
     chunks = [chunk for doc in load_documents(root) for chunk in chunk_document(doc)]
     if not chunks:
@@ -20,6 +21,7 @@ def build_chunks(root=DATA):
     return sorted(chunks, key=lambda chunk: chunk.chunk_id)
 
 
+# 新集合名由整批分块内容确定。写入并核对数量后才切换读取别名，发布失败时读者仍可访问原快照。
 def publish(client, chunks, *, alias="shop_catalog", encoder=None):
     """整库发布。只有写入、校验成功后才将读取别名指向新集合。"""
     from app.rag.retriever import Retriever

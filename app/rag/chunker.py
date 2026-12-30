@@ -7,6 +7,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from app.rag.models import Chunk
 
 
+# 商品章节允许在内部切成相邻片段，政策条款和 FAQ 各自保持完整。主键包含版本、标题摘要和片段序号，可追溯同一来源。
 def chunk_document(doc, max_chars=360, *, overlap=50):
     if max_chars < 1:
         raise ValueError("分块长度必须为正数")

@@ -3,6 +3,7 @@ from langchain_core.tools import tool
 from app.services.logistics_service import shipment_rows
 
 
+# 已找到订单但还没有包裹时返回空 packages；查不到本人订单时返回 error，供会话清除旧订单指代。
 def logistics_tool(engine, user_id):
     @tool
     def get_logistics(order_id: str) -> dict:

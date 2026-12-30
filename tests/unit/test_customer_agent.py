@@ -8,6 +8,7 @@ from app.agent.customer_agent import ask
 from app.agent.tools.readonly import read_tools
 
 
+# 替换模型验证 CLI 的可恢复错误与来源拼接。引用应取自工具消息，即使模型正文省略出处也能追溯。
 class CustomerAgentTests(unittest.TestCase):
     def test_timeout_has_clear_status(self):
         agent = Mock()

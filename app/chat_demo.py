@@ -8,6 +8,7 @@ import httpx
 from app.config import CHAT_TOKENS
 
 
+# 按推荐、商品序号追问、订单查询的顺序复用一个会话；最后读取历史消息，检查完整轮次是否落库。
 def main():
     token = CHAT_TOKENS["demo-a"]
     if not token:

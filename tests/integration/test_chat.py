@@ -14,6 +14,7 @@ from app.main import app
 from app.memory import short_term as memory
 
 
+# 按 LangChain 的消息与更新两种格式产生工具调用、卡片和文本片段，使流式接口能在真实数据库上稳定复测。
 class StubAgent:
     async def astream(self, payload, **options):
         name = "search_products"
@@ -93,6 +94,7 @@ class ChatTests(unittest.TestCase):
             self.assertEqual(r.status_code, expected)
             self.assertEqual("access-control-allow-origin" in r.headers, expected == 200)
 
+    # 覆盖三种时序：同号同题回放，同号异题拒绝，读取后会话被更新则旧轮次不能写入。
     def test_replay_conflict_and_stale_save(self):
         rid = str(uuid4())
         ctx = memory.load_context(app.state.engine, "demo-a", self.cid, rid, "hi")

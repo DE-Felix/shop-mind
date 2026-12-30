@@ -17,6 +17,7 @@ def main():
         def new():
             return "/conversations/"+client.post("/conversations").raise_for_status().json()["conversation_id"]
 
+        # 通过真实聊天接口收集整轮 SSE，分别记录业务事件和从发出请求到收到完整正文的耗时。
         def send(url, question):
             start = perf_counter()
             res = client.post(url+"/chat", json={"message": question}).raise_for_status()

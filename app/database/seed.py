@@ -9,6 +9,7 @@ from app.database.mysql import (
 )
 
 
+# 订单日期由本次执行时间推算。重复导入遇到同一主键时保留已有行，库存变动和原订单日期也会保留。
 def seed(conn):
     now = datetime.now(UTC).replace(tzinfo=None, microsecond=0)
     records = {

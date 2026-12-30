@@ -6,6 +6,7 @@ from app import config, main
 from app.rag import reranker
 
 
+# 用可控的异步事件模拟慢模型，分别验证启动可继续、单模型失败互相隔离，以及聊天续期的范围。
 class WarmupTests(unittest.IsolatedAsyncioTestCase):
     async def test_refresh_keeps_chat_loaded_without_repeating_bge(self):
         from app import warmup
@@ -50,6 +51,7 @@ class WarmupTests(unittest.IsolatedAsyncioTestCase):
                     release.set()
 
 
+# 模拟显卡返回非有限分数，验证同批会用 CPU 重试，后续批次继续使用已经加载的 CPU 实例。
 class RerankTests(unittest.TestCase):
     def test_gpu_failure_retries_on_cpu_and_stops_reloading(self):
         from app.rag.reranker import Ranker

@@ -33,6 +33,7 @@ def describe(data):
     return "、".join(parts)
 
 
+# 只把可识别的预算、颜色、场景和功能转成结构化字段。同类词匹配到多项时略过该字段，避免擅自选定。
 def extract(text):
     result = {}
     budget = re.search(r"(?:预算(?:是|为|在|上限)?\s*|^)([1-9]\d{0,4})(?![\d.])", text)
@@ -46,6 +47,7 @@ def extract(text):
     return result
 
 
+# 查看偏好即时读库。更新或清除先放到 ctx.preference_change，待本轮提交成功后再持久化。
 def command(engine, user, ctx, question):
     q = question.strip(" 。！？?")
     if re.fullmatch(r"(?:查看|显示|查询)(?:我的)?(?:偏好|长期记忆)|你记住了什么", q):

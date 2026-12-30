@@ -6,6 +6,7 @@ from pymilvus import MilvusClient
 from app.rag.retriever import Chunk, Retriever
 
 
+# 注入固定向量、分数和模拟客户端，分别检查写入字段、两路共享的过滤条件，以及精排后截取前 K 项的顺序。
 class RetrievalTests(unittest.TestCase):
     def setUp(self):
         self.client = Mock(spec=MilvusClient)

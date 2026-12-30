@@ -15,6 +15,7 @@ def reply(text):
     return [("delta", {"text": text})]
 
 
+# 明确的查单或查物流用本人账号直接查库。无匹配订单时仍给出回答；问法超出这一分支才返回 None。
 def order_query(engine, user, state, question):
     q = re.sub(r"\s+", "", question.strip("。！？?"))
     # 只匹配查询，改地址、催单、多意图等继续交给 Agent。
@@ -27,6 +28,7 @@ def order_query(engine, user, state, question):
         return None
     oid = match["id"]
     if oid and ORDER_CHOICE.fullmatch(oid):
+        # “第二笔”指上一轮订单卡片的第二项；重新查列表可能因新增订单而改变顺序。
         ids = state.get("pending", {}).get("ids", [])
         n = position(ORDER_CHOICE.fullmatch(oid)[1])
         if not 1 <= n <= len(ids):
@@ -58,6 +60,7 @@ def order_query(engine, user, state, question):
     return [event] + reply(text)
 
 
+# 按预算推荐返回商品卡片并保存候选顺序；精确库存或价格查询按颜色返回。两者都以当次数据库结果为准。
 def product_query(engine, user, state, question, product_id):
     q = re.sub(r"\s+", "", question.strip("。！？?"))
     budget = re.fullmatch(r"(?:请|帮我)?(?:预算)?(\d{1,5})(?:元|块)?以[内下](?:的)?推荐(?:一款)?耳机", q)
@@ -67,8 +70,10 @@ def product_query(engine, user, state, question, product_id):
             prefs = long_term.load(db, user)
             if simple and not prefs and "budget" not in state:
                 return None
+            # 预算依次取本条消息、当前会话和账号偏好。聊天里用元，商品表里用分。
             cap = int(budget[1]) if budget else state.get("budget", prefs.get("budget"))
             rows = product_rows(db, max_price_fen=cap * 100 if cap is not None else None)
+        # Python 排序稳定：先排颜色，再排功能，同等功能的商品仍按颜色偏好排列。
         if prefs.get("color"):
             rows.sort(key=lambda item: item["color"] != prefs["color"])
         if prefs.get("feature") == "主动降噪" or (not prefs.get("feature") and prefs.get("usage") == "通勤"):

@@ -17,6 +17,7 @@ class Ineligible(ValueError):
 def check_window(delivered, now):
     if not delivered:
         raise Ineligible("尚未签收，暂时无法办理无理由退货。")
+    # 库内签收时间按 UTC 解释，先换算成北京时间的日期再比较。即使深夜签收，次日零点也算窗口的第一天。
     day = delivered.replace(tzinfo=UTC).astimezone(BEIJING).date()
     elapsed = (now.astimezone(BEIJING).date() - day).days
     # 半开区间 [次日零时, 第八天零时)，包含第七天最后一秒的所有微秒。
@@ -27,6 +28,7 @@ def check_window(delivered, now):
     return (day + timedelta(days=7)).isoformat()
 
 
+# 列表和提交复核共用同一套资格判断。通过时返回订单行、数量与截止日，失败时抛出可展示的原因。
 def _option(row, active, now):
     if row.status != "已签收":
         raise Ineligible("订单未处于已签收状态，无法办理无理由退货。")
@@ -56,6 +58,7 @@ def return_options(conn, user, order_id=None):
                         .order_by(orders.c.created_at.desc(), orders.c.order_id, items.c.sku_id)).all()
     if not rows:
         return []
+    # 退货按订单中的整行商品办理。批量查同一批订单行的申请，再逐行给出可退或受阻原因。
     keys = [f"{row.order_id}:{row.sku_id}" for row in rows]
     active = set(conn.scalars(select(cases.c.active_item).where(cases.c.active_item.in_(keys))))
     now = datetime.now(UTC)
@@ -79,6 +82,7 @@ def inspect_item(conn, user, order_id, sku_id, *, lock=False, now=None):
     return _option(row, conn.scalar(active.with_for_update() if lock else active), now)
 
 
+# 重新读取订单行生成申请摘要。客户端仅提供订单、SKU、原因和确认项，数量与截止日取自业务数据。
 def validate(conn, user, data, *, lock=False):
     item = inspect_item(conn, user, data["order_id"], data["sku_id"], lock=lock)
     if data.get("intact") is not True or data.get("complete") is not True:

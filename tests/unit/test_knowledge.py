@@ -9,6 +9,7 @@ from app.rag.document_loader import load_documents, parse_markdown, read_documen
 from app.rag.ingest import build_chunks
 
 
+# 用实际资料校验来源标注，再构造临时文件测试重复章节、文档版本和切分边界；这些检查发生在发布前。
 class KnowledgeTests(unittest.TestCase):
     def test_dev_labels(self):
         cases = Path(__file__).resolve().parents[1] / "fixtures" / "knowledge_dev.json"
@@ -42,6 +43,7 @@ class KnowledgeTests(unittest.TestCase):
         self.assertTrue(all(0 < len(c.content) <= 12 for c in parts))
         self.assertEqual("".join(c.content for c in parts), text)
 
+    # 用不重复的字符定位重叠区间，直接比较切片边界，确保下一章节的正文不会混入上一个知识块。
     def test_product_overlap_stays_inside_section(self):
         doc = next(d for d in load_documents() if d.knowledge_type == "product")
         text = "".join(chr(0x4e00 + n) for n in range(600))

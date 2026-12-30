@@ -9,6 +9,7 @@ TOPICS = {"product": "商品咨询", "order": "订单与物流", "return": "退�
           "policy": "售后政策", "support": "人工服务"}
 
 
+# 优先识别退货规则和流程，再匹配宽泛的“退货”。否则询问政策就可能进入办理分支，误弹商品选择表单。
 def topic_for(question):
     if re.search(r"退货(?:政策|规则|条件|期限|要求|流程|怎么|如何)|[七7]天无理由|几天内能退|"
                  r"(?:怎么|如何|怎样)(?:申请|办理)?退货|(?:咨询|了解)(?:一下)?退货", question):
@@ -28,8 +29,10 @@ def switch_topic(state, topic):
     if not topic:
         return
     if topic != state.get("topic"):
+        # 后续用轮数截取同话题的最近消息。转入新话题时从零开始，旧摘要仍可单独查看。
         state["topic_turns"] = 0
     state["topic"] = topic
+    # 订单选择和商品候选各属于一个话题。离开话题时清掉这些指代，防止下一轮把“这单”或“第二款”关联到旧结果。
     if topic != "order":
         state.pop("pending", None)
         state.pop("order_id", None)
@@ -73,6 +76,7 @@ def position(value):
     return int(value) if value.isdigit() else "一二三四五六七八九十".index(value) + 1
 
 
+# 将本轮的预算、序号和相对日期转成模型可用的提示，并更新当前话题。序号超出候选范围时返回 None，交由调用方澄清。
 def prepare(question, state):
     switch_topic(state, topic_for(question))
     today = datetime.now(timezone(timedelta(hours=8))).date()
@@ -110,6 +114,7 @@ def prepare(question, state):
             hints.append(f"本轮选择订单 {ids[n - 1]}，请重新查询该订单")
         else:
             hints.append(f"待选择订单 {ids}")
+    # 历史消息窗口有限；同一话题已有三轮后，把该话题的摘要附在问题后面，让更早的选择仍可作为背景。
     if state.get("topic_turns", 0) >= 3:
         summary = state.get("summary", {}).get(state.get("topic"))
         if summary:
@@ -121,6 +126,7 @@ def prepare(question, state):
 
 def observe(state, name, args, data):
     if name in ("search_products", "compare_products"):
+        # 一个型号可有多个颜色。保留每个型号首次出现的顺序，使“第二款”和页面卡片对得上。
         unique = {}
         for row in data:
             unique.setdefault(row["product_id"], row)

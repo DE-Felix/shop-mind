@@ -11,6 +11,7 @@ from app.database.mysql import create_db, inventory, orders, skus
 from app.database.seed import seed
 
 
+# 使用开发库验证工具实际返回的金额、库存及账号范围。涉及库存变化的用例使用临时 SKU 或未提交事务。
 @unittest.skipUnless(config.DB_PASSWORD and config.DB_NAME.endswith("_dev"), "需要开发库")
 class BusinessTests(unittest.TestCase):
     @classmethod
@@ -41,6 +42,7 @@ class BusinessTests(unittest.TestCase):
         self.assertEqual({row["battery_hours"] for row in rows}, {8, 10})
         self.assertTrue(any(row["available"] == 0 for row in rows))
 
+    # 同一订单分别以本人和另一账号查询，同时校验订单总额按分计算，以及模型工具参数不暴露 user_id。
     def test_order_isolation_and_prices(self):
         alice = self.tools("demo-a")
         bob = self.tools("demo-b")

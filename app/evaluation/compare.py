@@ -12,6 +12,7 @@ from app.rag.ingest import build_chunks
 from app.rag.retriever import Retriever
 
 
+# 每种方法对同一个问题返回按排名排列的块 ID；评分阶段才使用标注来源，无需把答案型号交给检索器。
 def top10(reader, mode, query):
     if mode == "rerank":
         return [h.chunk.chunk_id for h in reader.search(query, top_k=10)]
@@ -29,6 +30,7 @@ def top10(reader, mode, query):
     return [r.get("chunk_id") or r["id"] for r in result[0]]
 
 
+# 固定集合快照和有标注的测试题。目标在前五名计一次命中，倒数排名统计到第十名，未召回的题贡献零分。
 def benchmark():
     fixtures = ROOT / "tests/fixtures"
     tests = json.loads((fixtures / "heldout.json").read_text(encoding="utf-8"))

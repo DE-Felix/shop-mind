@@ -10,6 +10,7 @@ from app.database.mysql import create_db, metadata
 from app.rag.reranker import backend_name
 
 
+# 数据库建表在接收请求前完成；模型加载交给后台任务，因此普通业务查询可先使用同一个连接池。
 @asynccontextmanager
 async def lifespan(app):
     engine = create_db()
@@ -41,6 +42,7 @@ app.add_middleware(
 app.include_router(router)
 
 
+# 供启动验收读取预热快照。精排后来回退到 CPU 时，reranker_device 反映当前设备。
 @app.get("/health/models")
 def model_status(request: Request):
     """最近一次预热结果及当前精排引擎，不主动触发模型加载。"""

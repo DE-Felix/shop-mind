@@ -3,6 +3,7 @@ import unittest
 from app.memory.session_state import observe, prepare
 
 
+# 直接操作会话状态，重放推荐与查单后的序号追问，检查去重顺序、预算和过期订单指代。
 class MemoryTests(unittest.TestCase):
     def test_variant_order_and_budget(self):
         state = {}

@@ -6,6 +6,7 @@ from app.config import DEVICE, EMBEDDING_MODEL
 _lock = Lock()
 
 
+# 编码模型在进程内复用。预热和在线请求都经由 encode 的锁进入模型，避免同时首次加载或推理。
 @lru_cache(maxsize=1)
 def _model():
     from sentence_transformers import SentenceTransformer

@@ -13,6 +13,7 @@ class ReturnBoundary(unittest.TestCase):
         self.assertTrue(supported("第二款续航多久", [hit]))
         self.assertEqual(product_for("Air Lite 续航多久", {"product":{"product_id":"AIR-S"}}), "AIR-LITE")
 
+    # 测试时间取在北京时间申请窗口两端，覆盖次日零点前一瞬和第八天零点，检验半开区间是否正确。
     def test_beijing_calendar(self):
         delivered = datetime(2026, 12, 25, 16, 1)  # 北京时间 26 日 00:01
         start = datetime(2026, 12, 27, tzinfo=BEIJING)

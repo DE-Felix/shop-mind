@@ -20,6 +20,7 @@ from app.agent.tools.readonly import read_tools
 from app.database.mysql import create_db
 
 
+# 每次用已认证账号构建业务工具。模型只填写查询参数，订单工具从闭包取得账号。
 def build_agent(engine, *, authenticated_user_id):
     model = ChatOllama(
         base_url=config.OLLAMA_URL, model=config.CHAT_MODEL, reasoning=False,
@@ -36,6 +37,7 @@ def build_agent(engine, *, authenticated_user_id):
     )
 
 
+# 单轮 CLI 调用在这里把模型结果、引用和异常整理成字典；网页聊天的逐段输出由 streaming.generate 处理。
 def ask(agent, question):
     try:
         result = agent.invoke({"messages": [{"role": "user", "content": question}]})

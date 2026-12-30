@@ -30,6 +30,7 @@ CHAT_TOKENS = {f"demo-{suffix.lower()}": os.getenv(f"SHOP_TOKEN_{suffix}")
                for suffix in ("A", "B", "EMPTY")}
 
 
+# 显式配置优先。缺省时先找项目 models 下的目录，仅在缺少该目录时返回模型仓库标识。
 def model_path(variable, name):
     configured = os.getenv(variable)
     path = ROOT / (configured or f"models/{name}")

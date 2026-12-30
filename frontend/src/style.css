@@ -6,6 +6,7 @@ button:disabled{opacity:.52;cursor:default}
 button:not(:disabled):hover{color:var(--jade)}
 :focus-visible{outline:3px solid #47bdab;outline-offset:3px}
 button svg{flex-shrink:0}
+/* 整页占据当前可视高度。侧栏历史和主区消息各自滚动，输入区位于消息滚动区之外。 */
 .layout{height:100dvh;display:flex;font-size:14px;line-height:1.6}
 aside{width:248px;flex-shrink:0;display:flex;flex-direction:column;padding:28px 18px 16px;background:linear-gradient(162deg,#143e3e,#102d31 70%);color:#f3fffb}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px;padding:0 9px;letter-spacing:2px}
@@ -58,6 +59,7 @@ article{display:flex;align-items:flex-start;gap:12px;margin:23px 0;overflow-wrap
 .user .body{background:#d8f4ea;padding:12px 18px;border-radius:17px 3px 17px 17px;max-width:85%}
 .avatar{display:grid;place-items:center;background:var(--ink);color:#a6f4d6;border-radius:12px;width:36px;height:36px;flex-shrink:0}
 .assistant .body{min-width:0;flex:1;padding-top:4px}
+/* 保留模型分段输出的换行。长标识符由外层 article 负责折行，避免撑宽消息列。 */
 .text{white-space:pre-wrap;font-size:15px;line-height:1.85}
 .source{font-weight:400;margin-top:12px;font-size:12px}
 .panel{margin-top:12px;max-width:530px}
@@ -77,12 +79,14 @@ input[type=checkbox]{accent-color:var(--jade);width:16px;height:16px}
 .login input{margin:10px 0}
 .login .primary{width:100%;margin-top:10px}
 .close{position:absolute;right:20px;top:20px}
+/* 在窄屏上把侧栏改为抽屉。遮罩层低于抽屉，允许用户点击菜单项或点击外部收起。 */
 @media(max-width:920px){
   aside{position:fixed;inset:0 auto 0 0;z-index:4;display:none}
   .shade{z-index:3}
   aside.shown,.mobile{display:flex}
   .wrap{width:92%}
 }
+/* 手机宽度下压缩欢迎区和输入区间距，把纵向空间留给消息。 */
 @media(max-width:600px){
   header{min-height:58px;gap:10px}
   header strong{font-size:14px}

@@ -30,6 +30,7 @@ def insufficient(context, question):
     yield from handoff(context.state, question, ["查询店铺知识库", "补全问题后再次检索，证据仍不足"])
 
 
+# 把可精确回答的问法映射成已发布文档的章节标题。空元组让调用方继续走常规检索或模型决策。
 def section_names(question, product_id, topic):
     if topic == "policy":
         return ("第一条 申请期限", "第二条 商品状态")
@@ -48,6 +49,7 @@ def read_preferences(engine, user):
         return long_term.load(conn, user)
 
 
+# 此异步生成器依次产出工具进度、业务卡片和正文片段。消费方 api.chat.stream 负责把完整结果作为一轮提交。
 async def generate(engine, user, context, question):
     # 阻塞式数据库查询放到工作线程，避免一个会话占住整个异步事件循环。
     direct = await asyncio.to_thread(route, engine, user, context, question)
@@ -77,6 +79,7 @@ async def generate(engine, user, context, question):
     if headings:
         yield "status", {"tool": "search_knowledge"}
         pid = None if topic == "policy" else product_id
+        # 先按标题精确取已发布的章节。命中时直接发来源和原文，可省去向量编码、重排和聊天模型生成。
         sections = await asyncio.to_thread(exact_sections, pid, headings)
         if sections:
             args = {"knowledge_type": "product" if pid else "policy", "product_id": pid}
@@ -101,6 +104,7 @@ async def generate(engine, user, context, question):
                 yield event
             return
         yield observe(context.state, "search_knowledge", args, hits)
+        # 把提前查到的证据作为一次已完成的工具调用交给 Agent。两条消息用同一 ID 配对。
         call_id = str(uuid4())
         messages.extend([
             AIMessage(content="", tool_calls=[{"id": call_id, "name": "search_knowledge", "args": args}]),
@@ -126,6 +130,7 @@ async def generate(engine, user, context, question):
                     for call in msg.tool_calls:
                         calls[call["id"]] = call["args"]
                         yield "status", {"tool": call["name"]}
+                    # updates 也可能带同一条完整回答；已经从 messages 发过增量时，跳过这份正文。
                     if not streamed and not msg.tool_calls and isinstance(msg.content, str) and msg.content:
                         yield "delta", {"text": msg.content}
                     streamed = False

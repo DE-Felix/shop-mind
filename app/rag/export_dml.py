@@ -20,11 +20,13 @@ class Scorer(torch.nn.Module):
         if self.model.config.model_type != "xlm-roberta" or self.model.config.num_labels != 1:
             raise ValueError("仅支持单分数 XLM-RoBERTa 重排序模型")
 
+    # 导出的图包含 sigmoid，输出可与线上精排阈值比较的单个分数；每一行对应一个问题与候选文本对。
     def forward(self, input_ids, attention_mask):
         logits = self.model(input_ids=input_ids, attention_mask=attention_mask, return_dict=False)[0]
         return logits.float().sigmoid()
 
 
+# 先导出含参数输入的计算图，再将命名参数写入外部权重文件，用偏移和长度关联张量，最后校验整张图。
 def export(folder):
     source = signature()
     net = Scorer().eval()

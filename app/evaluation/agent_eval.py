@@ -7,6 +7,7 @@ from time import perf_counter
 from app.config import ROOT
 
 
+# 按场景编号把 unittest 的耗时和错误对回任务清单。跳过的测试也会使验收失败，避免将未执行场景计入通过数。
 def main():
     suite = unittest.defaultTestLoader.discover(str(ROOT/"tests/integration"), pattern="test_workflows.py")
     tasks = json.loads((ROOT/"tests/fixtures/tasks.json").read_text(encoding="utf-8"))

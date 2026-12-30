@@ -12,6 +12,7 @@ def template(text):
     return re.sub(r"air[\s-]*(?:s|lite)|听澜|[\W\d_]+", "", text.casefold())
 
 
+# 先排查开发题与留出题的模板重合，再按题目和目标块对齐各检索方式，以同一批完整候选比较排名。
 def main():
     fixtures = ROOT / "tests/fixtures"
     dev, test = (json.loads((fixtures / filename).read_text(encoding="utf-8"))

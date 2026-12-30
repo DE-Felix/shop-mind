@@ -3,6 +3,7 @@ from sqlalchemy import select
 from app.database.mysql import inventory, products, skus
 
 
+# 每一行对应一种 SKU，含颜色、分为单位的售价和可售数量。调用方决定是否合并为型号卡片。
 def product_rows(conn, *, keyword="", max_price_fen=None, product_ids=None, in_stock=True):
     query = (
         select(products, skus.c.sku_id, skus.c.color, skus.c.price_fen, inventory.c.available)

@@ -33,6 +33,7 @@ class ReturnOptions(unittest.TestCase):
         self.assertNotIn("confirmation", other)
         self.assertEqual(other["return_options"], [])
 
+    # 在构造好数据后再监听 SQL 执行次数；同时检查他人订单隔离、已有申请拦截及可退列表，防止以漏查换取提速。
     def test_options_batch_queries_keep_active_case_and_ownership_checks(self):
         with self.engine.begin() as db:
             db.execute(products.insert().values(product_id="AIR-S", name="S", category="蓝牙耳机",

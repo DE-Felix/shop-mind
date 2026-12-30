@@ -37,6 +37,7 @@ class Dialogue(unittest.TestCase):
         tool = self.enterContext(patch("app.agent.streaming.search_knowledge"))
         tool.ainvoke = AsyncMock(side_effect=AssertionError("意外调用向量检索"))
 
+    # 在测试库中按线上顺序读取上下文、收集事件和提交轮次；传入既有请求编号时可检验偏好是否被重复写入。
     def ask(self, question, *, user="a", cid=None, rid=None):
         cid, rid = cid or self.cid, rid or str(uuid4())
         ctx = memory.load_context(self.engine, user, cid, rid, question)
@@ -93,6 +94,7 @@ class Dialogue(unittest.TestCase):
         self.assertEqual(len(self.ask("500元以内推荐耳机", cid=cid)[0]["products"]), 2)
         self.assertIn("300", self.ask("查看我的偏好", cid=cid)[1])
 
+    # 制造两个基于同一版本的轮次，先提交后一个；前一个发生冲突时，其暂存偏好也必须随写入失败。
     def test_memory_writes_follow_turn_commit(self):
         ctx = memory.load_context(self.engine, "a", self.cid, "r", "记住我喜欢白色")
         async def pending():

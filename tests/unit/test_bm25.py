@@ -8,6 +8,7 @@ from app.database.milvus import build_schema
 from app.rag.hybrid_search import candidates
 
 
+# 检查中文分析器与 BM25 函数的输入输出字段，再拦截混合检索请求，核对稀疏查询使用原文且过滤条件一致。
 class MilvusBM25Tests(unittest.TestCase):
     def test_chinese_analyzer(self):
         fields = {field["name"]: field for field in build_schema().to_dict()["fields"]}

@@ -15,6 +15,7 @@ logger = logging.getLogger(__name__)
 
 
 def preload_chat():
+    # 沿用正式聊天的上下文长度，用固定问候生成一个 token，让 Ollama 完成加载并进入驻留期。
     with httpx.Client(base_url=config.OLLAMA_URL, timeout=90, trust_env=False) as client:
         response = client.post("/api/chat", json={
             "model": config.CHAT_MODEL, "keep_alive": config.KEEP_ALIVE,
@@ -27,6 +28,7 @@ def preload_chat():
             raise RuntimeError("Ollama 未完成预热")
 
 
+# 每个模型单独记录 loading、ready 或 failed，以及耗时毫秒数。单项失败由该任务记录，其他模型仍可完成预热。
 async def load(state, name, function, *args):
     start = perf_counter()
     state[name] = {"status": "loading"}
@@ -55,6 +57,7 @@ async def run(state):
 
 
 async def maintain_chat(state):
+    # BGE 实例由当前 Python 进程持有；需要定时续期的是 Ollama 管理的聊天模型。
     while config.REFRESH_SECONDS > 0:
         await asyncio.sleep(config.REFRESH_SECONDS)
         await refresh_chat(state)
